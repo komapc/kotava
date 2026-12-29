@@ -74,3 +74,17 @@ test('English for words that only their inflected forms mention', () => {
   assert.equal(en.analyse('jugemena')[0].glosses[0], 'desired'); assert.ok(!en.analyse('jugemena')[0].french)   // from the verb
   assert.ok(!en.analyse('vedeyafa')[0].french); assert.deepEqual(en.analyse('vedeyafa')[0].glosses, ['national'])  // translated
 })
+test('prefixes of mood', () => {
+  const g = (w: string, x = e) => x.analyse(w)[0]?.glosses[0]
+  for (const [w, fr, english] of [
+    ['rodefulir', 'être en état de boire', 'be physically able to drink'], ['djupokulí', 'espérer boire', 'hope to drink'], ['fogesestur', 's’imaginer manger', 'imagine eating'],
+    ['laxuyulir', 'risquer de boire', 'risk drinking'], ['gibekivar', 'passer son temps à craindre', 'keep fearing'], ['rodefestú', 'être en état de manger', 'be physically able to eat'], ['soblid', 'vivre', 'live'],
+  ]) { assert.equal(g(w), fr); assert.equal(g(w, en), english) }
+  assert.equal(e.analyse('gonomal')[0].lemma, 'gon- + omá')
+})
+test('me- negates any word', () => {
+  assert.equal(en.analyse('metrelaf')[0].glosses[0], 'not short'); assert.equal(e.analyse('metrelaf')[0].lemma, 'me- + trelaf')
+  assert.equal(en.analyse('someblir')[0].glosses[0], 'not live'); assert.match(en.rough(en.tokens('Kabay someblir.')).map((p) => p.text).join(' '), /does not live/)
+  assert.match(e.rough(e.tokens('Kabay someblir.')).map((p) => p.text).join(' '), /ne vit pas/)
+})
+test('verbs of state made from adjectives', () => { assert.equal(en.analyse('tuyatkawer')[0].glosses[0], 'become furious'); assert.equal(en.analyse('tuyatkawer')[0].tag, '3s.pres') })

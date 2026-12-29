@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { AlertTriangle, ArrowRight, CheckCircle, Copy, Loader2, Shuffle } from 'lucide-react'
+import { randomArticle } from './wikipedia'
 import { Engine, TAG_TEXT, type Data, type Issue, type Reading, type Token } from './engine'
 
 type Mode = 'words' | 'rough' | 'fluent'
@@ -68,6 +69,7 @@ const App = () => {
   const [text, setText] = useState(EXAMPLES[0][1])
   const [mode, setMode] = useState<Mode>('words')
   const [picked, setPicked] = useState<number | null>(null)
+  const [minSize, setMinSize] = useState(200)
   const [loadingArticle, setLoadingArticle] = useState(false)
   const [copied, setCopied] = useState(false)
   const [ai, setAi] = useState<{ source: string; lang: Lang; text: string; error: string } | null>(null)
@@ -124,13 +126,10 @@ const App = () => {
   }
   const answer = ai?.source === text && ai.lang === lang ? ai : null           // an edited text needs a new translation
 
-  const randomArticle = async () => {
+  const loadArticle = async () => {
     setLoadingArticle(true)
     try {
-      const r = await fetch('https://avk.wikipedia.org/api/rest_v1/page/random/summary')
-      if (!r.ok) throw new Error(`HTTP ${r.status}`)
-      const d = await r.json()
-      change([d.title, d.extract].filter(Boolean).join('\n\n'))
+      change(await randomArticle(minSize, MAX_AI))       // short enough for the AI
       setError('')
     } catch (e) {
       setError(`Could not load a Wikipedia article (${e instanceof Error ? e.message : 'network error'}).`)
@@ -182,9 +181,15 @@ const App = () => {
             <section className={panel}>
               <div className="flex justify-between items-center mb-2 min-h-8">
                 <h2 className={label}>Kotava</h2>
-                <button onClick={randomArticle} disabled={loadingArticle} className={small} title="Load a random Kotava Wikipedia article">
-                  {loadingArticle ? <Loader2 className="w-4 h-4 animate-spin" /> : <Shuffle className="w-4 h-4" />} Random article from Wikipedia
-                </button>
+                <div className="flex flex-wrap justify-end items-center gap-x-1">
+                  <button onClick={loadArticle} disabled={loadingArticle} className={small} title="Load a random Kotava Wikipedia article">
+                    {loadingArticle ? <Loader2 className="w-4 h-4 animate-spin" /> : <Shuffle className="w-4 h-4" />} Random article
+                  </button>
+                  <select value={minSize} onChange={(e) => setMinSize(Number(e.target.value))} aria-label="Minimum article length" title="Minimum article length"
+                    className="bg-white/10 hover:bg-white/20 text-white/80 text-sm rounded-md px-1.5 py-1 focus:outline-none focus:ring-2 focus:ring-purple-400">
+                    {[0, 200, 500, 1000].map((n) => <option key={n} value={n} className="text-black">{n ? `${n}+ characters` : 'any length'}</option>)}
+                  </select>
+                </div>
               </div>
               <div className="relative h-52 sm:h-72 bg-white/5 border border-white/20 rounded-lg overflow-hidden focus-within:ring-2 focus-within:ring-purple-400">
                 <div ref={back} aria-hidden="true" className={`${box} absolute inset-0 overflow-y-scroll text-transparent pointer-events-none`}>
@@ -289,7 +294,7 @@ const App = () => {
 
           <section className="mt-8 max-w-3xl mx-auto text-white/75 text-sm space-y-2">
             <p><a className="underline" href="https://en.wikipedia.org/wiki/Kotava">Kotava</a> is a constructed language whose vocabulary is not based on any existing language.</p>
-            <p>Your text is analysed on your device and is sent only when you press “Translate with AI”. “Random article from Wikipedia” loads a text from the Kotava Wikipedia. Google Analytics counts visits and AI translations; it never gets your text.</p>
+            <p>Your text is analysed on your device and is sent only when you press “Translate with AI”. “Random article” loads a text from the Kotava Wikipedia. Google Analytics counts visits and AI translations; it never gets your text.</p>
           </section>
         </main>
       </div>

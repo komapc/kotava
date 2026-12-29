@@ -30,13 +30,54 @@ export const TAG_TEXT: Record<string, string> = {
   '1s': 'I', '2s': 'you (sg.)', '3s': 'he/she/it', '1p': 'we (incl.)', '2p': 'you (pl.)', '3p': 'they', '4p': 'we (excl.)',
   pres: 'present', past: 'past', fut: 'future', 'part-act': 'active participle', 'part-pas': 'passive participle', adj: 'agreement vowel',
 }
-// Productive prefixes, from the prefix entries of fr.wiktionary.
-const MODAL: [string, string][] = [
-  ['gon', 'devoir'], ['go', 'devoir'], ['rot', 'pouvoir'], ['ro', 'pouvoir'], ['djum', 'vouloir'], ['dju', 'vouloir'],
-  ['grup', 'savoir'], ['gru', 'savoir'], ['gil', 'avoir l’habitude de'], ['gi', 'avoir l’habitude de'], ['fol', 'croire'], ['fo', 'croire'],
-  ['co-', '(cond.)'],
+type Say = (g: string) => string
+// Prefixes of mood, from the prefix entries and the listed verbs of fr.wiktionary: before a consonant, before a vowel, French, English.
+const MOOD: [string, string, Say, Say][] = [
+  ['go', 'gon', (g) => `devoir ${g}`, (g) => `have to ${g}`],
+  ['gode', 'godef', (g) => `avoir besoin de ${g}`, (g) => `need to ${g}`],
+  ['gono', 'gonov', (g) => `être obligé de ${g}`, (g) => `be obliged to ${g}`],
+  ['gove', 'goveb', (g) => `s’obliger à ${g}`, (g) => `force oneself to ${g}`],
+  ['govo', 'govod', (g) => `se dépêcher de ${g}`, (g) => `hurry to ${g}`],
+  ['ro', 'rot', (g) => `pouvoir ${g}`, (g) => `can ${g}`],
+  ['rode', 'rodef', (g) => `être en état de ${g}`, (g) => `be physically able to ${g}`],
+  ['rono', 'ronov', (g) => `avoir le droit de ${g}`, (g) => `be allowed to ${g}`],
+  ['rove', 'roveb', (g) => `se permettre de ${g}`, (g) => `allow oneself to ${g}`],
+  ['rovo', 'rovod', (g) => `avoir l’occasion de ${g}`, (g) => `have the opportunity to ${g}`],
+  ['dju', 'djum', (g) => `vouloir ${g}`, (g) => `want to ${g}`],
+  ['djuga', 'djugal', (g) => `désirer ${g}`, (g) => `wish to ${g}`],
+  ['djuka', 'djukar', (g) => `aimer ${g}`, (g) => `like to ${g}`],
+  ['djuku', 'djukur', (g) => `vouloir absolument ${g}`, (g) => `be determined to ${g}`],
+  ['djupo', 'djupok', (g) => `espérer ${g}`, (g) => `hope to ${g}`],
+  ['djupro', 'djuprog', (g) => `accepter de ${g}`, (g) => `be willing to ${g}`],
+  ['gru', 'grup', (g) => `savoir ${g}`, (g) => `can ${g}`],
+  ['grura', 'grurav', (g) => `apprendre à ${g}`, (g) => `learn to ${g}`],
+  ['gi', 'gil', (g) => `avoir l’habitude de ${g}`, (g) => `usually ${g}`],
+  ['gibe', 'gibed', (g) => `passer son temps à ${g}`, (g) => `keep ${EN.ing(g)}`],
+  ['gita', 'gitab', (g) => `ne plus supporter de ${g}`, (g) => `be fed up with ${EN.ing(g)}`],
+  ['la', 'lag', (g) => `essayer de ${g}`, (g) => `try to ${g}`],
+  ['laju', 'lajup', (g) => `réussir à ${g}`, (g) => `manage to ${g}`],
+  ['lasu', 'lasug', (g) => `s’efforcer de ${g}`, (g) => `strive to ${g}`],
+  ['laxu', 'laxuy', (g) => `risquer de ${g}`, (g) => `risk ${EN.ing(g)}`],
+  ['nu', 'nuv', (g) => `sembler ${g}`, (g) => `seem to ${g}`],
+  ['nuji', 'nujid', (g) => `faire semblant de ${g}`, (g) => `pretend to ${g}`],
+  ['nuru', 'nuruy', (g) => `affirmer ${g}`, (g) => `claim to ${g}`],
+  ['fo', 'fol', (g) => `croire ${g}`, (g) => `think one can ${g}`],
+  ['foge', 'foges', (g) => `s’imaginer ${g}`, (g) => `imagine ${EN.ing(g)}`],
+  ['so', 'sok', (g) => g, (g) => g],                                                              // general truths
+  ['co-', 'co-', (g) => `(cond.) ${g}`, (g) => `(would) ${g}`],
 ]
-const DEGREE: [string, string][] = [['lolo', 'de plus en plus'], ['lele', 'de moins en moins'], ['lod', 'plus'], ['lo', 'plus'], ['led', 'moins'], ['le', 'moins'], ['lid', 'aussi'], ['li', 'aussi']]
+const PREFIX = [...MOOD].sort((a, b) => a[0].length - b[0].length).flatMap(([c, v, fr, en]): [string, boolean | null, Say, Say][] => (c === v ? [[c, null, fr, en]] : [[v, true, fr, en], [c, false, fr, en]]))
+const elide = (g: string) => g.replace(/\b(de|ne) (?=[aeiouéèêàâîôœ])/g, (x) => x[0] + '’')
+// Verbs made from an adjective: abdaf "humid" → tuabdá "make humid", tuabdawé "become humid".
+const STATE: [string, Say, Say, Say, Say][] = [
+  ['tu', (g) => `rendre ${g}`, (g) => `devenir ${g}`, (g) => `make ${g}`, (g) => `become ${g}`],
+  ['gri', (g) => `faire cesser d’être ${g}`, (g) => `cesser d’être ${g}`, (g) => `make no longer ${g}`, (g) => `stop being ${g}`],
+  ['dim', (g) => `rendre à nouveau ${g}`, (g) => `redevenir ${g}`, (g) => `make ${g} again`, (g) => `become ${g} again`],
+  ['gu', (g) => `garder ${g}`, (g) => `rester ${g}`, (g) => `keep ${g}`, (g) => `stay ${g}`],
+]
+const SI: [string, string, string][] = [['decit', 'kilo', 'kilo'], ['celem', 'méga', 'mega'], ['felem', 'giga', 'giga'], ['tung', 'téra', 'tera'], ['decem', 'hecto', 'hecto'], ['sanea', 'déci', 'deci'], ['decemea', 'centi', 'centi'], ['decitea', 'milli', 'milli'], ['celemea', 'micro', 'micro'], ['felemea', 'nano', 'nano'], ['tungea', 'pico', 'pico']]
+const UNITS = /^(mètre|gramme|litre|seconde|octet|watt|volt|hertz|joule|ampère|tonne|metre|meter|gram|liter|litre|second|byte|ampere|ton)s?$/
+const DEGREE: [string, string][] = [['lolod', 'de plus en plus'], ['leled', 'de moins en moins'], ['lilid', 'toujours aussi'], ['lili', 'toujours aussi'], ['lolo', 'de plus en plus'], ['lele', 'de moins en moins'], ['lod', 'plus'], ['lo', 'plus'], ['led', 'moins'], ['le', 'moins'], ['lid', 'aussi'], ['li', 'aussi']]
 const UNIT: Record<string, number> = { tan: 1, tol: 2, bar: 3, balem: 4, alub: 5, tev: 6, per: 7, anyust: 8, lerd: 9 }
 const SCALE: Record<string, number> = { san: 10, decem: 100, decit: 1000, kun: 1e4, vunt: 1e5, celem: 1e6 }
 /** tol-decit-san-anyust → 2018; NaN if the parts do not form a number. */
@@ -74,7 +115,6 @@ const VERBAL: [string, string, (g: string) => string][] = [
 const TOTAL: [string, string][] = [['vol', 'contraire de :'], ['abdi', 'par avance :']]
 // "Total" suffixes, added to any noun, adjective or verb: ewala → ewalama, aptolk → aptolkam, luvakaf → luvakamaf, estú → estumú.
 // For each suffix: French for a noun, an adjective or adverb, a verb; then the same in English.
-type Say = (g: string) => string
 /** "penser à" + beaucoup → "penser beaucoup à" */
 const after = (g: string, adverb: string) => g.replace(/( (?:à|de|sur|pour|avec|to|of|on|for|at|with|from|in|about))?$/, (prep) => ` ${adverb}${prep}`)
 const INFIX: [string, Say[], Say[]][] = [
@@ -106,8 +146,7 @@ const takesVowel = (pos: string) => /^(adjectif|déterminant|article|pronom)/.te
 const isAdj = (pos: string) => /^(adjectif|déterminant|article)/.test(pos) && !pos.includes('numéral')
 
 // The same wording in English, keyed like the French tables above.
-const MODAL_EN: Record<string, string> = { gon: 'have to', go: 'have to', rot: 'can', ro: 'can', djum: 'want to', dju: 'want to', grup: 'can', gru: 'can', gil: 'usually', gi: 'usually', fol: 'think one can', fo: 'think one can', 'co-': '(would)' }
-const DEGREE_EN: Record<string, string> = { lolo: 'more and more', lele: 'less and less', lod: 'more', lo: 'more', led: 'less', le: 'less', lid: 'as', li: 'as' }
+const DEGREE_EN: Record<string, string> = { lolod: 'more and more', leled: 'less and less', lilid: 'still as', lili: 'still as', lolo: 'more and more', lele: 'less and less', lod: 'more', lo: 'more', led: 'less', le: 'less', lid: 'as', li: 'as' }
 const nth = (n: number) => `${n}${n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] ?? 'th'}`
 const NUM_EN: ((n: number) => string)[] = [(n) => `${n}`, nth, (n) => `of ${n} years`, (n) => `${n} years`, (n) => `${nth(n)} (person)`, (n) => `${n}`, (n) => `${n}`]
 const RULES_EN: ((g: string) => string)[] = [(g) => `being ${g}`, (g) => `in ${/^[aeiou]/.test(g) ? 'an' : 'a'} ${g} way`, (g) => `place of ${g}`, (g) => `kind of ${g}`, (g) => `set of ${g}`, (g) => `${g} (f.)`, (g) => `${g} (m.)`]
@@ -119,6 +158,25 @@ const SAYS: [RegExp, RegExp][] = [
   [/ -inda$/, /^(sorte|type|genre|espèce) d/], [/ -ra$/, /^(action|fait) d/], [/ -siki$/, /^(outil|instrument)/], [/ -siko$/, /^(machine|appareil)/], [/ -f$/, /^(relatif|qui concerne) /],
 ]
 const TOTAL_EN: Record<string, string> = { vol: 'opposite of:', abdi: 'in advance:' }
+
+/** Regular verb forms: danká → dankayal = danká + past + 2nd person. Every verb the form could belong to, with its tag. */
+function lemmasOf(w: string): [string, string][] {
+  const last = w.at(-1)!, out: [string, string][] = []
+  if (PLAIN[last]) {
+    out.push([w, '1s.pres'])
+    const m = w.match(/^(.*)([aeiou])([yt])([áéíóú])$/)
+    if (m && PLAIN[m[4]] === m[2]) out.push([m[1] + m[4], `1s.${m[3] === 'y' ? 'past' : 'fut'}`])
+  } else if (END[last]) {
+    const t = w.match(/^(.*)([aeiou])([yt])\2.$/)
+    if (t) out.push([t[1] + ACC[t[2]], `${END[last]}.${t[3] === 'y' ? 'past' : 'fut'}`])
+    const v = w.at(-2)!
+    if (ACC[v]) out.push([w.slice(0, -2) + ACC[v], `${END[last]}.pres`])
+  }
+  // participles, with or without the vowel of agreement: geltrayan "proved", pulvis "speaking"
+  const q = w.match(/^(.*?)([aeiou])(?:[yt]\2)?([sn])(?:on|[aeiou])?$/)
+  if (q) out.push([q[1] + ACC[q[2]], q[3] === 's' ? 'part-act' : 'part-pas'])
+  return out
+}
 
 export class Engine {
   private cache = new Map<string, Reading[]>()
@@ -158,26 +216,8 @@ export class Engine {
   }
   private verbs(w: string): Reading[] { return this.lemma(w).filter((r) => r.pos === 'verbe') }
 
-  /** Regular verb forms: danká → dankayal = danká + past + 2nd person. */
   private verbForm(w: string): Reading[] {
-    const last = w.at(-1)!
-    const out: Reading[] = []
-    const add = (lemma: string, tag: string) => { for (const r of this.verbs(lemma)) out.push({ ...r, tag }) }
-    if (PLAIN[last]) {
-      const m = w.match(/^(.*)([aeiou])([yt])([áéíóú])$/)
-      if (m && PLAIN[m[4]] === m[2]) add(m[1] + m[4], `1s.${m[3] === 'y' ? 'past' : 'fut'}`)
-    } else if (END[last]) {
-      const t = w.match(/^(.*)([aeiou])([yt])\2.$/)
-      if (t) add(t[1] + ACC[t[2]], `${END[last]}.${t[3] === 'y' ? 'past' : 'fut'}`)
-      const v = w.at(-2)!
-      if (ACC[v]) add(w.slice(0, -2) + ACC[v], `${END[last]}.pres`)
-    }
-    // participles, with or without the vowel of agreement: geltrayan "proved", pulvis "speaking"
-    const q = w.match(/^(.*?)([aeiou])(?:[yt]\2)?([sn])(?:on|[aeiou])?$/)
-    if (q) {
-      add(q[1] + ACC[q[2]], q[3] === 's' ? 'part-act' : 'part-pas')
-    }
-    return out
+    return lemmasOf(w).filter(([, tag]) => tag !== '1s.pres').flatMap(([lemma, tag]) => this.verbs(lemma).map((r) => ({ ...r, tag })))
   }
 
   /** Readings of a form listed in the dictionary or derived from it by regular inflection. */
@@ -202,15 +242,27 @@ export class Engine {
       const n = end.test(w) ? numeral(w.replace(end, '')) : NaN
       if (n) return [{ lemma: w.replace(/([oa][yf]|eaf)[aeiou]$/, '$1'), pos, tag: '', glosses: [(this.en ? NUM_EN[i] : say)(n)] }]
     }
-    for (const [p, fr] of MODAL) {
-      if (!w.startsWith(p)) continue
-      const v = this.known(w.slice(p.length)).filter((r) => r.pos === 'verbe')
-      if (v.length) return v.slice(0, 1).map((r) => ({ ...r, lemma: `${p.replace('-', '')}- + ${r.lemma}`, glosses: [`${this.en ? MODAL_EN[p] : fr} ${r.glosses[0] ?? ''}`.trim()], guess: true }))
+    const base = (x: string) => { const k = this.known(x); return k.length || depth > 1 ? k : this.compound(x, depth + 1) }
+    // basic prefixes come first: gonomal is gon + omal, not gono + mal; only then verbs that are compounds themselves (somerewar = so + me + rewar)
+    for (const find of depth > 1 ? [(x: string) => this.known(x)] : [(x: string) => this.known(x), base]) for (const [p, beforeVowel, french, english] of PREFIX) {
+      const rest = w.slice(p.length)
+      if (!w.startsWith(p) || (beforeVowel !== null && /^[aeiouáéíóú]/.test(rest) !== beforeVowel)) continue
+      const r = find(rest).find((x) => x.pos === 'verbe' && x.glosses.length)
+      if (r) return [{ ...r, lemma: `${p.replace('-', '')}- + ${r.lemma}`, glosses: r.glosses.slice(0, 1)
+        .map((g) => (this.en && !r.french ? english(g) : elide(french(g)))), note: undefined, guess: true }]
     }
     for (const [p, fr] of DEGREE) {
       if (!w.startsWith(p)) continue
       const a = this.known(w.slice(p.length)).filter((r) => isAdj(r.pos) || r.pos === 'adverbe')
       if (a.length) return a.slice(0, 1).map((r) => ({ ...r, lemma: `${p}- + ${r.lemma}`, glosses: [`${this.en ? DEGREE_EN[p] : fr} ${r.glosses[0] ?? ''}`.trim()], guess: true }))
+    }
+    // me-: negation of any word. metrelaf "not short"
+    if (w.startsWith('me') && w.length > 4) {
+      const r = base(w.slice(2)).find((x) => x.glosses.length && /^(nom$|nom commun|adjectif|adverbe|verbe)/.test(x.pos) && !x.pos.includes('numéral') && (x.pos === 'verbe' || w.length > 5))
+      if (r) {
+        const en = this.en && !r.french, g = r.glosses[0]
+        return [{ ...r, lemma: `me- + ${r.lemma}`, glosses: [r.pos === 'verbe' ? (en ? (g.startsWith('can ') ? `be unable to ${g.slice(4)}` : `not ${g}`) : `ne pas ${g}`) : !r.pos.startsWith('nom') ? `${en ? 'not' : 'non'} ${g}` : g.includes(' ') ? `${en ? 'lack of:' : 'absence de :'} ${g}` : `non-${g}`], note: undefined, guess: true }]
+      }
     }
     for (const [x, french, english] of INFIX) for (const put of withoutInfix(w, x)) {
       const r = this.known(put).find((y) => y.glosses.length && /^(nom|adjectif|adverbe|verbe)/.test(y.pos) && !/propre|numéral/.test(y.pos))
@@ -218,7 +270,6 @@ export class Engine {
       const say = (this.en && !r.french ? english : french)[r.pos.startsWith('nom') ? 0 : r.pos === 'verbe' ? 2 : 1]
       return [{ ...r, lemma: `${r.lemma} + -${x}-`, glosses: [say(r.glosses[0])], note: undefined, guess: true }]
     }
-    const base = (x: string) => { const k = this.known(x); return k.length || depth > 1 ? k : this.compound(x, depth + 1) }
     const make = (r: Reading, affix: string, pos: string, gloss: string): Reading[] => [{ ...r, lemma: `${r.lemma} + ${affix}`, pos, glosses: [gloss], note: undefined, guess: true }]
     for (const [i, [end, puts, from, pos, french]] of RULES.entries()) {
       const gloss = this.en ? RULES_EN[i] : french
@@ -245,6 +296,21 @@ export class Engine {
       if (!w.startsWith(p) || w.length < p.length + 4) continue
       const r = base(w.slice(p.length)).find((x) => x.glosses.length)
       if (r) return [{ ...r, lemma: `${p}- + ${r.lemma}`, glosses: [`${this.en ? TOTAL_EN[p] : fr} ${r.glosses[0]}`], guess: true }]
+    }
+    const unit = SI.filter(([p]) => w.startsWith(p)).sort((a, b) => b[0].length - a[0].length)[0]
+    if (unit) {
+      const r = this.known(w.slice(unit[0].length)).find((x) => x.pos.startsWith('nom') && UNITS.test(x.glosses[0] ?? ''))
+      if (r) return [{ ...r, lemma: `${unit[0]}- + ${r.lemma}`, glosses: [(this.en ? unit[2] : unit[1]) + r.glosses[0]], guess: true }]
+    }
+    for (const [lemma, tag] of lemmasOf(w)) {
+      const stem = lemma.slice(0, -1), v = PLAIN[lemma.at(-1)!]
+      for (const [p, make, become, makeEn, becomeEn] of STATE) {
+        if (!stem.startsWith(p) || stem.length < p.length + 3) continue
+        const self = lemma.endsWith('awé'), x = self ? lemma.slice(p.length, -3) : stem.slice(p.length)
+        const r = (self ? [x + 'af', x + 'f'] : [x + v + 'f', x + 'af']).flatMap((y) => this.lemma(y)).find((y) => isAdj(y.pos) && y.glosses.length)
+        const en = this.en && !r?.french
+        if (r) return [{ ...r, lemma: `${p}- + ${r.lemma}`, pos: 'verbe', tag, glosses: [(self ? (en ? becomeEn : become) : en ? makeEn : make)(r.glosses[0])], note: undefined, guess: true }]
+      }
     }
     if (w.includes('-')) {
       const parts = w.split('-').filter(Boolean).map((x) => this.known(x)[0])
@@ -284,6 +350,8 @@ export class Engine {
   private conj(gloss: string, tag: string, withSubject: boolean, perfect: boolean, passive: boolean, neg: string, cond: boolean): string {
     const [p0, t] = tag.split('.')
     const p = p0 === '4p' ? '1p' : p0
+    const not = gloss.match(/^ne (pas|plus) (.+)$/)
+    if (not) { gloss = not[2]; neg ||= not[1] }
     const refl = gloss.match(/^(?:se |s[’'])(\S+)(.*)$/)
     const [head, ...rest] = refl ? [refl[1], ...refl[2].trim().split(' ')] : gloss.split(' ')
     const fr = this.d.fr
