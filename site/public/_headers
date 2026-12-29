@@ -1,7 +1,6 @@
 /*
   X-Frame-Options: DENY
   X-Content-Type-Options: nosniff
-  X-Robots-Tag: noindex
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: geolocation=(), microphone=(), camera=()
   Content-Security-Policy: default-src 'self'; script-src 'self' https://geo.lipu.dev https://*.googletagmanager.com; connect-src 'self' https://avk.wikipedia.org https://geo.lipu.dev https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; frame-ancestors 'none'; base-uri 'none'; form-action 'none'
