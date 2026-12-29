@@ -58,3 +58,15 @@ test('labels inside a gloss do not reach the rough English', () => {
   const s = en.rough(en.tokens('Va rin albá. Toklize aal ?')).map((p) => p.text).join(' ')
   assert.doesNotMatch(s, /singular|Where\?/)
 })
+
+test('total suffixes on nouns, adjectives and verbs', () => {
+  const first = (w: string, x = e) => x.analyse(w)[0]
+  assert.equal(first('ewalama').lemma, 'ewala + -m-'); assert.equal(first('ewalama').glosses[0], 'petit(e) île')
+  assert.equal(first('ewalapa').glosses[0], 'grand(e) île'); assert.equal(first('ewalaja').glosses[0], 'mauvais(e) île')
+  assert.equal(first('aptolkam').lemma, 'aptolk + -m-'); assert.equal(first('balkapon').lemma, 'balkon + -p-')
+  assert.equal(first('kusackafa').lemma, 'kusaf + -ck-'); assert.equal(first('kusackafa').tag, 'adj')
+  assert.equal(first('estumuyur').lemma, 'estú + -m-'); assert.equal(first('estumuyur').tag, '3s.past')
+  assert.equal(first('trakupú').glosses[0], 'penser beaucoup à')
+  assert.ok(first('ewalama').guess); assert.deepEqual(issues('Bat ewalam tir.').length, 1)
+})
+test('a name in mid-sentence is not read as a word with a total suffix', () => assert.ok(e.tokens('koe Valaam ewala')[1].name))
