@@ -1,5 +1,6 @@
 // Dictionary rows that the texts use but that have no English yet, most frequent first: lemma, part of speech, French.
-// node test/missing_en.ts > ../data/out/missing_en.tsv ; then corpus/translate_glosses.py
+// With --all, every untranslated row of the dictionary follows.
+// node test/missing_en.ts [--all] > ../data/out/missing_en.tsv ; then corpus/translate_glosses.py
 import { readFileSync } from 'node:fs'
 import { Engine, type Data, type English } from '../src/engine.ts'
 const root = new URL('../../', import.meta.url).pathname
@@ -18,4 +19,8 @@ for (const f of ['train', 'dev', 'articles']) for (const l of readFileSync(`${ro
     }
   }
 function add(w: string, pos: string, g: string) { const k = [w, pos, g.split('|').slice(0, 3).join('|')].join('\t'); n.set(k, (n.get(k) ?? 0) + 1) }
+if (process.argv.includes('--all')) {
+  for (const [w, rows] of Object.entries(d.lem)) rows.forEach(([p, g], i) => { if (g && !en[w]?.[i]) add(w, d.pos[p], g) })
+  for (const [w, g] of unlisted) if (!en[w]) add(w, '-', g)
+}
 console.log([...n].sort((a, b) => b[1] - a[1]).map(([k]) => k).join('\n'))
