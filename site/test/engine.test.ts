@@ -70,3 +70,7 @@ test('total suffixes on nouns, adjectives and verbs', () => {
   assert.ok(first('ewalama').guess); assert.deepEqual(issues('Bat ewalam tir.').length, 1)
 })
 test('a name in mid-sentence is not read as a word with a total suffix', () => assert.ok(e.tokens('koe Valaam ewala')[1].name))
+test('English for words that only their inflected forms mention', () => {
+  assert.equal(en.analyse('jugemena')[0].glosses[0], 'desired'); assert.ok(!en.analyse('jugemena')[0].french)   // from the verb
+  assert.ok(!en.analyse('vedeyafa')[0].french); assert.deepEqual(en.analyse('vedeyafa')[0].glosses, ['national'])  // translated
+})

@@ -1,5 +1,5 @@
 """English glosses for the site: data/en/todo.tsv (rows asked for) + data/en/p*.txt (translations) -> site/public/data/en.json.
-Translated from the French glosses by Claude (2026-12-29). A leading "# " marks a definition, not a gloss."""
+Translated from the French glosses by Claude (p1-p5) and DeepSeek (p6, corpus/translate_glosses.py). A leading "# " marks a definition, not a gloss."""
 import json, pathlib
 R = pathlib.Path(__file__).resolve().parents[1]
 D = json.load(open(R / "site/public/data/dict.json"))
@@ -18,6 +18,10 @@ for w, rows in D["lem"].items():
         elif x[1].startswith("lettre "): e = "letter " + w[:1].lower()
         r.append(e or 0)
     if any(r): out[w] = r
+for rows in D["irr"].values():                         # lemmas without an entry of their own, known from inflected forms
+    for w, _, *g in rows:
+        k = (w, "-", "|".join(g[0].split("|")[:3])) if g and g[0] and w not in D["lem"] else None
+        if k in T: used.add(k); out[w] = [T[k]]
 print("translated entries", len(used), "of", len(T), "| lemmas", len(out), "of", len(D["lem"]))
 assert len(used) == len(T), list(set(T) - used)[:5]
 (R / "site/public/data/en.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))

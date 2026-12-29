@@ -10,7 +10,7 @@ The MIT license in `LICENSE` covers the code. It does not cover these files, whi
 - `data/fixes.tsv`: hand corrections
 
 Changes made: entries were extracted from the dump of 2026-12-01, cleaned, shortened and partly corrected.
-The English glosses were translated from the French ones by AI (Claude).
+The English glosses were translated from the French ones by AI (Claude and DeepSeek).
 
 The example "A cancelled bus" in `site/src/App.tsx` is a sentence quoted on French Wiktionary from a
 [video](https://youtu.be/m9U4Ip7Lb5g) by Luce Vergneaux (*Jonvielera Den Veygadik*, 2020). It is not covered by the MIT license.
