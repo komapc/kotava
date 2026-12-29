@@ -72,6 +72,32 @@ const VERBAL: [string, string, (g: string) => string][] = [
   ['siko', 'nom', (g) => `appareil pour ${g}`], ['sik', 'nom', (g) => `personne qui fait : ${g}`], ['nik', 'nom', (g) => `personne qui subit : ${g}`],
 ]
 const TOTAL: [string, string][] = [['vol', 'contraire de :'], ['abdi', 'par avance :']]
+// "Total" suffixes, added to any noun, adjective or verb: ewala → ewalama, aptolk → aptolkam, luvakaf → luvakamaf, estú → estumú.
+// For each suffix: French for a noun, an adjective or adverb, a verb; then the same in English.
+type Say = (g: string) => string
+/** "penser à" + beaucoup → "penser beaucoup à" */
+const after = (g: string, adverb: string) => g.replace(/( (?:à|de|sur|pour|avec|to|of|on|for|at|with|from|in|about))?$/, (prep) => ` ${adverb}${prep}`)
+const INFIX: [string, Say[], Say[]][] = [
+  ['ck', [(g) => `${g} ordinaire`, (g) => `moyennement ${g}`, (g) => after(g, 'modérément')], [(g) => `average ${g}`, (g) => `moderately ${g}`, (g) => after(g, 'moderately')]],
+  ['ns', [(g) => `trop peu de ${g}`, (g) => `insuffisamment ${g}`, (g) => after(g, 'insuffisamment')], [(g) => `not enough ${g}`, (g) => `insufficiently ${g}`, (g) => after(g, 'too little')]],
+  ['rs', [(g) => `trop de ${g}`, (g) => `trop ${g}`, (g) => after(g, 'trop')], [(g) => `too much ${g}`, (g) => `too ${g}`, (g) => after(g, 'too much')]],
+  ['ny', [(g) => `bon(ne) ${g}`, (g) => `agréablement ${g}`, (g) => after(g, 'bien')], [(g) => `good ${g}`, (g) => `pleasantly ${g}`, (g) => after(g, 'well')]],
+  ['j', [(g) => `mauvais(e) ${g}`, (g) => `désagréablement ${g}`, (g) => after(g, 'mal')], [(g) => `bad ${g}`, (g) => `unpleasantly ${g}`, (g) => after(g, 'badly')]],
+  ['m', [(g) => `petit(e) ${g}`, (g) => `légèrement ${g}`, (g) => after(g, 'un peu')], [(g) => `small ${g}`, (g) => `slightly ${g}`, (g) => after(g, 'a little')]],
+  ['p', [(g) => `grand(e) ${g}`, (g) => `très ${g}`, (g) => after(g, 'beaucoup')], [(g) => `big ${g}`, (g) => `very ${g}`, (g) => after(g, 'a lot')]],
+]
+/** Where a total suffix may be taken out of a word, and what is left: the vowel before it is repeated after it, or is a linking "a". */
+function withoutInfix(w: string, x: string): string[] {
+  const out: string[] = []
+  for (let i = w.lastIndexOf(x); i > 2; i = w.lastIndexOf(x, i - 1)) {
+    const v = w[i - 1], rest = w.slice(i + x.length), stem = w.slice(0, i - 1)
+    if (!ACC[v]) continue
+    if (rest && (rest[0] === v || rest[0] === ACC[v])) out.push(stem + rest)
+    if (rest === 'on') out.push(stem + v + rest)
+    if (v === 'a' && (!rest || rest === 'on')) out.push(stem + rest)
+  }
+  return out
+}
 const SUBJECT: Record<string, string> = { '1s': 'je', '2s': 'tu', '1p': 'nous', '2p': 'vous', '4p': 'nous' }
 const PRONOUNS = new Set(['jin', 'rin', 'in', 'min', 'win', 'sin', 'cin'])
 const VOWEL = /[aeiou]$/
@@ -176,6 +202,12 @@ export class Engine {
       const a = this.known(w.slice(p.length)).filter((r) => isAdj(r.pos) || r.pos === 'adverbe')
       if (a.length) return a.slice(0, 1).map((r) => ({ ...r, lemma: `${p}- + ${r.lemma}`, glosses: [`${this.en ? DEGREE_EN[p] : fr} ${r.glosses[0] ?? ''}`.trim()], guess: true }))
     }
+    for (const [x, french, english] of INFIX) for (const put of withoutInfix(w, x)) {
+      const r = this.known(put).find((y) => y.glosses.length && /^(nom|adjectif|adverbe|verbe)/.test(y.pos) && !/propre|numéral/.test(y.pos))
+      if (!r) continue
+      const say = (this.en && !r.french ? english : french)[r.pos.startsWith('nom') ? 0 : r.pos === 'verbe' ? 2 : 1]
+      return [{ ...r, lemma: `${r.lemma} + -${x}-`, glosses: [say(r.glosses[0])], note: undefined, guess: true }]
+    }
     const base = (x: string) => { const k = this.known(x); return k.length || depth > 1 ? k : this.compound(x, depth + 1) }
     const make = (r: Reading, affix: string, pos: string, gloss: string): Reading[] => [{ ...r, lemma: `${r.lemma} + ${affix}`, pos, glosses: [gloss], note: undefined, guess: true }]
     for (const [i, [end, puts, from, pos, french]] of RULES.entries()) {
@@ -229,7 +261,10 @@ export class Engine {
       const word = /^\p{L}/u.test(m[0])
       let t = m[0]
       if (word && t.endsWith('-') && !this.analyse(t).length) t = t.slice(0, -1)
-      out.push({ text: t, start: m.index, end: m.index + t.length, word, readings: word ? this.analyse(t) : [] })
+      let readings = word ? this.analyse(t) : []
+      // A capital in mid-sentence is a name (Valaam), not a word with a total suffix.
+      if (out.at(-1)?.word && t[0] !== t[0].toLowerCase() && / \+ -(ck|ns|rs|ny|j|m|p)-/.test(readings[0]?.lemma ?? '')) readings = []
+      out.push({ text: t, start: m.index, end: m.index + t.length, word, readings })
     }
     out.forEach((t) => { t.name = t.word && !t.readings.length && t.text[0] !== t.text[0].toLowerCase() })
     return out
