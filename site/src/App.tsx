@@ -116,6 +116,8 @@ const App = () => {
       const d = await r.json().catch(() => ({}))
       if (!r.ok || !d.text) throw new Error(d.error || `The translator did not answer (HTTP ${r.status}).`)
       setAi({ source, lang, text: d.text, error: '' })
+      // GA4, once the shared consent script has loaded it: direction and size, never the text itself
+      ;(window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.('event', 'translate', { direction: `avk-${lang}`, chars: source.length })
     } catch (e) {
       setAi({ source, lang, text: '', error: e instanceof Error ? e.message : 'The translator did not answer.' })
     } finally { setAsking(false) }
@@ -287,7 +289,7 @@ const App = () => {
 
           <section className="mt-8 max-w-3xl mx-auto text-white/75 text-sm space-y-2">
             <p><a className="underline" href="https://en.wikipedia.org/wiki/Kotava">Kotava</a> is a constructed language whose vocabulary is not based on any existing language.</p>
-            <p>Your text is analysed on your device and is sent only when you press “Translate with AI”. “Random article from Wikipedia” loads a text from the Kotava Wikipedia.</p>
+            <p>Your text is analysed on your device and is sent only when you press “Translate with AI”. “Random article from Wikipedia” loads a text from the Kotava Wikipedia. Google Analytics counts visits and AI translations; it never gets your text.</p>
           </section>
         </main>
       </div>
@@ -295,6 +297,7 @@ const App = () => {
         <div className="container mx-auto px-4 flex flex-wrap justify-center gap-x-5 gap-y-2">
           <a href="https://lipu.dev/" className="hover:text-white font-semibold text-white/80">lipu.dev</a>
           <span>Dictionary: <a className="underline hover:text-white" href="https://fr.wiktionary.org/wiki/Cat%C3%A9gorie:kotava">French Wiktionary</a> contributors, adapted, <a className="underline hover:text-white" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>{lang === 'en' && '; English meanings translated from the French ones by AI'}</span>
+          <a href="#" data-lipu-consent-open className="underline hover:text-white">Analytics settings</a>
         </div>
       </footer>
     </div>
