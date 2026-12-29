@@ -1,58 +1,83 @@
-# Котава ↔ французский: машинный перевод
+# Kotava reader
 
-Сайт: https://kotava.lipu.dev, приватный репозиторий komapc/kotava. Образец: `../apertium-dev/llm` (идо, NLLB-600M).
+Read texts in [Kotava](https://en.wikipedia.org/wiki/Kotava), a constructed language, in French or English.
+Live at **https://kotava.lipu.dev**.
 
-## Цель (Mark, 2026-12-29)
-Прочитать тексты на котаве и понять, не чушь ли это. Нужно только направление с котавы.
-То, что корпус в основном от одного автора, не проблема. Обучение модели для этого не требуется,
-план ниже отложен.
+- **Word by word:** lemma, grammatical form and meaning of every word.
+- **Rough translation:** made by grammar rules, without AI.
+- **Spelling and agreement check.**
+- **Fluent (AI):** optional; sends the text and its word analysis to an LLM.
 
-Чтение: `python3 gloss.py < текст` даёт подстрочник, дальше перевод по нему.
-Слепая проверка (10 фраз из test, `reading/blind_test.txt`): 8 совпали по смыслу, 2 частично.
+There is no custom translation model. Everything except "Fluent (AI)" is a dictionary (about 37,000 lemmas) plus rules,
+and runs in your browser. It only translates *from* Kotava.
 
-## Запуск
-    corpus/fetch_dump.sh             # дамп fr.wiktionary, ~900 МБ, проверка SHA-1
-    python3 corpus/extract_dump.py   # ~4 мин, разово
-    python3 corpus/build_dict.py     # data/out/dict.jsonl
-    python3 corpus/split.py          # train 4 630 / dev 225 / test 450
-    python3 eval/baseline_words.py test
-    python3 corpus/fetch.py        # сырые данные в data/raw; можно прервать и продолжить
-    python3 corpus/build_pairs.py  # чистые пары в data/out/pairs.jsonl и статистика
+## Run it locally
 
-Викисловарь качать только в один поток: при четырёх отвечает HTTP 429.
+You need Node.js 22.18 or later.
 
-## План
-1. [x] Корпус: Tatoeba + примеры fr.wiktionary, дедупликация. Стоп, если чистых пар < ~5 тыс.
-       2026-12-29: 5 334 пары (Викисловарь 4 032, Tatoeba 1 302).
-2. [x] Тест без утечек. Примеры Викисловаря делить целыми источниками (id видео без метки времени,
-       книга, выпуск газеты), Tatoeba делить группами связанных предложений.
-3. [~] Словарь готов, синтетики нет: леммы, переводы, морфология; ограниченная доля синтетики.
-4. [x] Базовая линия, пословный перевод, test chrF: avk→fra 39,9, fra→avk 33,1.
-5. [ ] v1: NLLB-600M (Kaggle T4), оба направления. Сравнить обычные токены и новые токены,
-       инициализированные средним векторов французских переводов.
-6. [ ] v2: обратный перевод отфильтрованной avk.wikipedia (много шаблонных статей).
-7. [ ] Оценка: chrF по направлениям и источникам, просмотр ошибок, отзыв носителя.
-8. [ ] Для сравнения: большая LLM со словарём и грамматикой в запросе. Её переводы в обучение не брать.
+```sh
+git clone https://github.com/komapc/kotava.git
+cd kotava/site
+npm ci
+npm run dev
+```
 
-## Решения
-- Поиск переводов слов выравниванием эмбеддингов не делаем: на идо почти не работал для
-  слов без внешнего сходства.
+This gives you everything except the AI button. The dictionary is included, so there is nothing else to download.
 
-## Лицензии
-- Веса NLLB: CC-BY-NC. Викисловарь: CC BY-SA. Tatoeba: CC BY.
-- Примеры Викисловаря цитируют видео и книги; права проверить до публикации корпуса.
+### With the AI button
 
-## Сайт и сравнение LLM (2026-12-29)
-- `site/` — локальный сайт (Vite + React): подстрочник, черновой французский, проверка ошибок. Опубликован: https://kotava.lipu.dev. Данные: `corpus/build_site_data.py`. Тесты: `npm test`, `node test/evaluate.ts dev|test`.
-- `eval/llm_compare.py` — сравнение через OpenRouter (ключ в `~/.secrets/OPENROUTER_API_KEY`, лимит $3); ответы и расход в `data/out/llm/log.jsonl`. Разбор слов: `site/test/export_analysis.ts`.
-- chrF на test (450 фраз), с разбором / без: Sonnet 5.6 54,7 / –; DeepSeek V4.1 Flash 1214 53,1 / 26,9; Kimi K3.2 Flash 52,9 / –; Haiku 5.5 45,5 / 15,2; правила без LLM 42,3. На 100 фразах: Mistral Large 4 41,3 (16 ответов обрезаны), Kimi без разбора 17,1. Потрачено $2,16.
-- Вывод: решают словарь и морфология; Sonnet, DeepSeek и Kimi статистически неразличимы. Кандидат для сайта — DeepSeek. Дальше: числительные (`tol-decit-san-anyuste`) и ложные разборы (`beoda` → «rayon B»).
-- 2026-12-29, позже: в разбор добавлены числительные и регулярное словообразование (-uca, -on, -ra, -xo, vol-, abdi- …); черновой chrF на dev 40,0 → 40,6, ложных подсказок по орфографии на train 301 → 206. `reading/fetch_articles.py` (12 случайных статей из дампа, seed 1) и `reading/translate_articles.py` (DeepSeek, меньше цента): все 12 статей связные и по теме.
-- Перед любым платным запуском дороже нескольких центов назвать Марку сумму и ждать «да».
-- Кнопка «Fluent (AI)»: `site/worker/index.ts` (Cloudflare Worker: сайт + `/api/translate`). Запуск локально: `cd site && npm run build && npx wrangler dev --port 4180` (ключ в `site/.dev.vars`, в git не попадает). Защита: `DAILY_USD` = $0,05 в сутки на всех (Durable Object, деньги резервируются до вызова), 6 запросов в минуту с адреса, до 1500 символов, только провайдеры без хранения данных и не дороже $0,1/$0,5 за 1 млн токенов. Разбор присылает браузер, поэтому сервер ему не доверяет: ущерб от злоупотребления ограничен дневным потолком.
-- Опубликовано 2026-12-29 с согласия Марка: https://kotava.lipu.dev (Cloudflare Worker `kotava-reader`). Обновить: `cd site && npm test && npm run build && npx wrangler deploy`. Ключ OpenRouter истекает 2027-03-29, общий лимит $5: до этого заменить (`npx wrangler secret put OPENROUTER_API_KEY`).
-- Английский (опубликован 2026-12-29 с согласия Марка): переключатель French / English. `data/en/todo.tsv` — 5092 строки самых частых слов, `data/en/p*.txt` — английские значения (перевёл Claude с французских толкований), `corpus/build_english.py` собирает `site/public/data/en.json`. Формы английских глаголов: `site/src/english.ts`. Непереведённые слова остаются на французском жёлтым курсивом; часть производных собирается из переведённых частей (`fromParts` в `engine.ts`).
-- Проверка английского: `node test/evaluate_en.ts` на 431 паре Tatoeba (пары в `data/raw`, не публиковать): черновой английский chrF 33,5; «Fluent (AI)» получает французский разбор и подсказку `PROMPT_EN`, её качество измерено только на глаз (14 фраз).
-- Аналитика (2026-12-29): GA4 `G-WPSNVDJ1EZ`, подключена через общий `https://geo.lipu.dev/consent.js` (исходник в lipu-hub, `geo/client/consent.js`). Событие `translate` {direction, chars} после ответа ИИ; сам текст не отправляется. Индексация открыта 2026-12-29 (Mark); `robots.txt`, `sitemap.xml` и canonical нужны для `check_sites.py` хаба.
-- Ручные исправления французских толкований: `data/fixes.tsv` (применяет `corpus/build_site_data.py`), английское значение — новой строкой в `data/en/todo.tsv` и `data/en/p5.txt`, затем `build_english.py`.
-- Тотальные суффиксы (замечание Worasik, 2026-12-29): -m-, -p-, -j-, -ny-, -ck-, -ns-, -rs- разбираются для любого существительного, прилагательного и глагола (`INFIX` в `engine.ts`): ewala → ewalama, aptolk → aptolkam. На train + dev + статьях разобрано 165 вхождений, замечаний 790 → 647 (правильные слова считались ошибками).
+Create `site/.dev.vars` (ignored by git) with an [OpenRouter](https://openrouter.ai/) key:
+
+```
+OPENROUTER_API_KEY=your-key
+```
+
+Then, in `site/`:
+
+```sh
+npm run build
+npx wrangler dev --port 4180
+```
+
+The model and the daily spending cap (`MODEL`, `DAILY_USD`) are in `site/wrangler.toml`.
+
+To use a model on your own machine, add `API_URL` (the full address of an OpenAI-compatible `/v1/chat/completions`
+endpoint) and `MODEL` to `.dev.vars`; `OPENROUTER_API_KEY` must still be set, to any value. The request also carries
+some OpenRouter-specific fields, which your server has to ignore. No local model has been tested yet.
+
+### Before you publish your own copy
+
+- Remove the analytics script from `site/index.html`; it reports to kotava.lipu.dev.
+- Change `name` and `routes` in `site/wrangler.toml`, and the address in the canonical link, `robots.txt` and `sitemap.xml`.
+
+## How good is it?
+
+chrF on 450 held-out sentences, Kotava to French (higher is better):
+
+| Method | chrF |
+|---|---|
+| Rules only | 42.3 |
+| DeepSeek V4.1 Flash, text only | 26.9 |
+| DeepSeek V4.1 Flash with the word analysis (used on the site) | 53.1 |
+
+The rules have been extended a little since then. English has been checked less thoroughly.
+
+## Layout
+
+| Path | Contents |
+|---|---|
+| `site/src/engine.ts` | Word analysis, checks and rough translation |
+| `site/worker/` | Cloudflare Worker: serves the site and calls the LLM |
+| `site/public/data/` | Dictionary used by the site |
+| `corpus/` | Scripts that download the sources and build the dictionary and corpus |
+| `eval/` | Quality measurements |
+| `data/` | Hand corrections and English glosses |
+| `docs/notes.ru.md` | Working notes, in Russian |
+
+Run the tests with `npm test` in `site/`. The scripts in `eval/` need the corpus, which is not included.
+
+Corrections from Kotava speakers are very welcome: please open an issue.
+
+## License
+
+Code: [MIT](LICENSE). Dictionary data: CC BY-SA 4.0, adapted from French Wiktionary; see [DATA-LICENSE.md](DATA-LICENSE.md).
