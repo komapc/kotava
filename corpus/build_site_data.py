@@ -14,6 +14,9 @@ def regular(lem, form, tag):
     k, t = tag.split("."); p = lem[-1].translate(PLAIN); base = lem[:-1] + ("" if t == "pres" else p + ("y" if t == "past" else "t"))
     return form == base + (lem[-1] if k == "1s" else p + END.get(k, "?"))
 D = [json.loads(l) for l in open(R / "data/out/dict.jsonl")]
+fixes = {(w, p): g.split("|") for w, p, g, _ in (l.split("\t") for l in (R / "data/fixes.tsv").read_text().splitlines() if l[:1] != "#")}
+for e in D:                                            # hand corrections, data/fixes.tsv
+    if not e["infl"]: e["glosses"] = fixes.get((e["form"], e["pos"]), e["glosses"])
 notes = {}
 for l in open(R / "data/raw/wikt_avk.jsonl"):          # definitions of purely grammatical words
     p = json.loads(l); q = bd.SEC.split(p["text"])
