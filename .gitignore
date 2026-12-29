@@ -1,0 +1,10 @@
+# Raw dumps and everything derived from the example corpus: may not be published, rebuilt by corpus/*.py
+data/raw/
+data/out/
+__pycache__/
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+.env*
+reading/blind_test.txt

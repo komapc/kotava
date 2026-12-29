@@ -1,0 +1,1200 @@
+701 read
+702 government
+703 exile
+704 lose
+705 animal|living creature
+706 back
+707 letter g
+708 with one's back to|south of
+709 must|have to
+710 yes|no
+711 bed
+712 moreover|besides|in addition
+713 generally|overall
+714 consciousness|awareness
+715 way|track
+716 desire|wish
+717 choose|decide on
+718 castle
+719 survive|outlive
+720 nearer|closer
+721 fight against|combat
+722 nothing
+723 not yet
+724 at night|during the night|by night
+725 freedom|liberty
+726 small|little
+727 speech|act of speaking
+728 word
+729 district|neighbourhood
+730 decade
+731 ten
+732 December
+733 prince
+734 all the same|in spite of everything
+735 museum
+736 action
+737 # Terminative action particle.
+738 infinite|endless
+739 bottle
+740 at the beginning of
+741 couple|pair
+742 towards
+743 in the east of
+744 except|apart from
+745 nation
+746 serve to|serve as
+747 Italy
+748 African
+749 variety|species
+750 donkey|kiang
+751 previous|preceding
+752 collection
+753 tomorrow
+754 meal
+755 bag
+756 poet
+757 moment
+758 association|grouping
+759 knowledge
+760 birthday|anniversary
+761 directly|observed first-hand
+762 his|her|its
+763 cat
+764 sky
+765 investigate
+766 some|any
+767 gracefully
+768 famous
+769 marriage|wedding
+770 condemn
+771 since|given that
+772 to a higher degree|at a higher level
+773 better
+774 buy
+775 not know|be unaware of
+776 isn't it?
+777 accept
+778 frequent|associate with
+779 fir tree
+780 honourably
+781 fortress
+782 love
+783 place|spot
+784 get to know|make the acquaintance of
+785 adventure
+786 on the left|to the left
+787 only|solely
+788 only once
+789 June
+790 indeed|that is how it is|obviously
+791 monastery
+792 influence
+793 in the south of
+794 above
+795 street
+796 floor|storey
+797 diet|regime
+798 explore
+799 ball|bullet
+800 official
+801 original
+802 stay|remain
+803 Japan
+804 Switzerland
+805 woodland|forest
+806 different
+807 experience|experiment
+808 trace|track
+809 magnificent|splendid
+810 # Quotation particle.
+811 feel like|want
+812 film
+813 Spanish
+814 air
+815 with one's back to|south of
+816 network
+817 can|know how to
+818 year
+819 train
+820 order|place an order for
+821 stay
+822 after
+823 characteristic|peculiarity|mark
+824 generation|being the source
+825 inside it|in there
+826 find|consider
+827 naked thing
+828 dimension
+829 nobody|no one|none
+830 in the same way
+831 over
+832 protect
+833 simply
+834 moreover|in addition|furthermore
+835 flee|run away
+836 given|in view of
+837 muzzle|snout
+838 learning|instruction
+839 learn
+840 course|current
+841 the (plural)
+842 those|the ones
+843 abandon
+844 realise|become aware of|notice
+845 exhibit|expose
+846 join|become a member of
+847 illustrate|decorate|adorn
+848 England
+849 necessary
+850 little by little|gradually
+851 necessary part of a whole
+852 photograph
+853 truth
+854 silence
+855 environment|surroundings
+856 grow
+857 there|in that place
+858 that one
+859 yellow
+860 begin|start|undertake
+861 content|contents
+862 declare|announce
+863 peace
+864 command|order
+865 observe
+866 offer
+867 falcon
+868 work|function|run
+869 soon|shortly|very quickly
+870 get ready for|prepare for
+871 health
+872 reality
+873 German
+874 hotel
+875 intuition
+876 have to take|have to choose
+877 stage|step
+878 disappear
+879 general
+880 person placing an order
+881 in front of
+882 red
+883 go and see|meet|find
+884 unlimited|boundless
+885 institute|institution
+886 dream|dream state
+887 something
+888 character|figure
+889 full|complete
+890 wealth|riches
+891 playing card
+892 rather than|in preference to
+893 bigger|larger
+894 mountain
+895 metre
+896 sovereign|ruler
+897 consist of
+898 horse
+899 high|tall
+900 week|seven-day period
+901 sensation
+902 strong|powerful
+903 chain
+904 soldier
+905 state
+906 from|away from
+907 distance
+908 telephone
+909 earth|land
+910 act on|act for
+911 article
+912 leaf|sheet
+913 larva
+914 why?|for what reason?
+915 two years
+916 free|set free
+917 letter
+918 thick
+919 daily
+920 take in hand|take care of
+921 thickly
+922 develop
+923 running
+924 minute
+925 hut|cabin
+926 market town|village
+927 hmm!|ahem!
+928 static thing|motionless thing
+929 artistic|artist
+930 gift|donation
+931 practise|exercise
+932 long
+933 true|truthful
+934 platform|terrace
+935 building|block of flats
+936 count|earl
+937 hall|room
+938 show|performance
+939 worker
+940 sell
+941 accompany
+942 suggest|propose
+943 do|there be
+944 how long|while
+945 to what degree|how much|how
+946 camera
+947 date
+948 route|course
+949 direct|govern
+950 park
+951 inform
+952 decide|determine
+953 have to be
+954 tribe
+955 thank
+956 manufactured item
+957 trial|lawsuit
+958 just after|shortly after
+959 pay the utmost attention to
+960 think through|think deeply
+961 building
+962 build|erect
+963 green
+964 map|card
+965 more and more
+966 sound
+967 gold
+968 dragon
+969 rain
+970 daffodil|jonquil
+971 canal|channel
+972 take|choose
+973 story|account
+974 yet|however
+975 Japanese
+976 foot
+977 bring to mind|suggest
+978 chief|head|leader
+979 aristocratic|noble
+980 apple
+981 classification|ranking
+982 cordillera|mountain range
+983 feel unwell|be in pain|feel bad
+984 child
+985 socialist
+986 society|group
+987 obtain|get
+988 have a relationship with
+989 distant|far away
+990 a little while ago|previously|just before
+991 literature
+992 mental|psychic|spiritual
+993 fly
+994 world|worldly
+995 a sort of|a kind of
+996 act|action|deed
+997 position
+998 being|existence
+999 where?|in what place?
+1000 twenty
+1001 thought
+1002 point|dot
+1003 besides|in addition to
+1004 in the west of
+1005 win|gain
+1006 Mexico
+1007 prefer
+1008 length
+1009 like very much
+1010 physical
+1011 search|research
+1012 anarchist
+1013 anarchic
+1014 revolution
+1015 appear
+1016 kill
+1017 plain
+1018 fourth
+1019 format
+1020 carry
+1021 mud
+1022 attack
+1023 come back to|return to
+1024 European
+1025 poem
+1026 miracle
+1027 kingdom
+1028 priest|pastor
+1029 intelligence
+1030 attribute|assign
+1031 decrease|diminish|shrink
+1032 spring|flowering season
+1033 domain|field|estate
+1034 legs|paws
+1035 possibility|eventuality
+1036 remark|point out
+1037 limit|edge
+1038 because|for
+1039 everywhere|on all sides
+1040 juice
+1041 north
+1042 September
+1043 subjugate|conquer
+1044 behaviour
+1045 well
+1046 wide|broad
+1047 hands
+1048 type|kind
+1049 feel|sense
+1050 soft|silky
+1051 hope
+1052 this year
+1053 deserve
+1054 to the right of|east of
+1055 clouds|cloudiness
+1056 publication
+1057 feel|experience
+1058 military
+1059 doctor|physician
+1060 dance
+1061 written work|writing
+1062 teeth
+1063 coin
+1064 luxury
+1065 concise|brief|short
+1066 six
+1067 essence|petrol
+1068 small boat
+1069 who?
+1070 for|for the duration of
+1071 thought
+1072 pond|pool
+1073 grandparent
+1074 watercourse|river
+1075 false|fake
+1076 instant|moment
+1077 Mrs|Miss|Ms
+1078 urban|city
+1079 hamlet
+1080 visit
+1081 Asia
+1082 Brazil
+1083 Spain
+1084 French person
+1085 before
+1086 foresee|plan
+1087 it's normal|it's fine|that's good
+1088 half
+1089 skin
+1090 eight
+1091 transfer
+1092 tail
+1093 pay a visit to
+1094 human
+1095 that
+1096 March
+1097 way|manner
+1098 code
+1099 neck
+1100 little brother|little sister|younger sibling
+1101 sentence
+1102 victory
+1103 be tired
+1104 hold|possess
+1105 produce|generate|make
+1106 goat|caprine
+1107 take off|remove
+1108 outside|outer area
+1109 collaborate with
+1110 easily
+1111 level with
+1112 paper
+1113 packet|parcel
+1114 army
+1115 filtering tool|sieve
+1116 cold
+1117 lover
+1118 talent
+1119 heritage|patrimony
+1120 make propaganda
+1121 authentic|true
+1122 finger
+1123 emperor
+1124 old man|old person
+1125 to|of
+1126 body|core|middle
+1127 year
+1128 personal
+1129 install|set up
+1130 belly|stomach
+1131 so|so much
+1132 treasure
+1133 fish
+1134 afterwards|some time later
+1135 trade|commerce
+1136 railway
+1137 sleep|sleeping
+1138 effect
+1139 indeed|in effect
+1140 enter|go into
+1141 bathe|put into water
+1142 cousin
+1143 discovery
+1144 inspire|insinuate
+1145 every day
+1146 tributary
+1147 collection|anthology
+1148 local
+1149 grey
+1150 leave|depart from
+1151 mountain
+1152 nor|neither
+1153 entrust|leave
+1154 Dutch
+1155 flag
+1156 hand
+1157 feet
+1158 or
+1159 room|piece
+1160 hide|conceal
+1161 seven
+1162 pleasant|agreeable
+1163 strength|force
+1164 nearby
+1165 sturdy|robust|strong
+1166 notice|observe
+1167 plate
+1168 tale
+1169 on the right|to the right
+1170 in the east
+1171 hospital
+1172 can|be able to
+1173 can|be able to
+1174 can be
+1175 flow
+1176 be enough for|suffice
+1177 adventurous|adventure
+1178 wind
+1179 continent
+1180 finish|end
+1181 at the top of
+1182 upper|at the top
+1183 which?|what?
+1184 navigate|sail
+1185 remember|recall|review
+1186 heat|warm up
+1187 material
+1188 estimate|esteem
+1189 hair
+1190 document
+1191 neighbouring
+1192 neighbour
+1193 second
+1194 square|place
+1195 empty|vacant
+1196 dwelling|accommodation
+1197 testify|bear witness
+1198 shoes|pair of shoes
+1199 share
+1200 provincial
+1201 vision|sight|view
+1202 modern
+1203 tool
+1204 service
+1205 pasta
+1206 Netherlands
+1207 congress
+1208 promotion
+1209 little finger
+1210 perimeter|outline
+1211 August
+1212 Armenian
+1213 happen|occur
+1214 cave
+1215 dead person
+1216 wound|injure|hurt
+1217 April
+1218 since then|from that moment
+1219 enter|write down
+1220 last|final
+1221 close|shut
+1222 be sitting|be seated
+1223 look|gaze
+1224 evoke|mention
+1225 # Particle of digression, of aside.
+1226 diploma
+1227 temple
+1228 remark|words
+1229 engineer
+1230 play
+1231 abbey
+1232 winter
+1233 prison
+1234 tragedy
+1235 wish|desire
+1236 connection
+1237 hear
+1238 stroll|go for a walk
+1239 hero
+1240 open sea|high seas
+1241 hot|warm
+1242 summer|hot season
+1243 eyes
+1244 shine
+1245 monkey|ape
+1246 desire|wish|aspire to
+1247 behind and against
+1248 fast|quick
+1249 how|by what means
+1250 roof
+1251 basket
+1252 meditate on
+1253 epidemic
+1254 all this|all these
+1255 perfect
+1256 catch sight of|glimpse
+1257 wheel
+1258 slope
+1259 going
+1260 certain
+1261 north-west of
+1262 less
+1263 just before
+1264 ticket|voucher
+1265 admire
+1266 underwater space
+1267 nocturnal|night
+1268 near|close to|towards
+1269 cause|source|origin
+1270 altitude|height
+1271 sharp|pointed
+1272 icy|frozen
+1273 piece of data
+1274 only
+1275 landscape
+1276 sense|meaning
+1277 nose
+1278 property|land
+1279 drama
+1280 secondary school|gymnasium
+1281 resource
+1282 cane|stick
+1283 chocolate
+1284 tenth
+1285 earth|soil
+1286 notice|realise
+1287 notion
+1288 writer|author
+1289 tasty|delicious
+1290 dig
+1291 go up|climb
+1292 bliss
+1293 go down|descend
+1294 number two
+1295 term|word
+1296 drink|beverage
+1297 drink
+1298 issue|question|point
+1299 of it|about that
+1300 spider
+1301 look like|resemble
+1302 title
+1303 exploration
+1304 commit oneself to|engage in
+1305 but not|but without
+1306 computer
+1307 difficult|arduous
+1308 contribute to
+1309 record
+1310 test
+1311 prevent
+1312 hello!
+1313 temperature
+1314 marry
+1315 young man
+1316 root
+1317 ornament|decoration
+1318 gift
+1319 India
+1320 Spaniard
+1321 Sweden
+1322 project|plan
+1323 well|amen|truly
+1324 affair|matter|business
+1325 arriving woman|newcomer
+1326 arrive at|reach
+1327 effortlessly
+1328 masculine|male
+1329 table
+1330 plane|level
+1331 garland
+1332 this one
+1333 brown
+1334 palace
+1335 limbs
+1336 secret
+1337 secretly|clandestinely
+1338 red-haired|russet
+1339 person in charge
+1340 drainage basin
+1341 club|association
+1342 page
+1343 by us|with us as the agents
+1344 congratulate
+1345 monument
+1346 supply|provide
+1347 sing
+1348 space
+1349 millimetre
+1350 obviously|evidently
+1351 # Idea of returning to an initial state.
+1352 go back to|set off again for
+1353 next year
+1354 like to feel|be inclined to feel
+1355 accompanying|being with
+1356 whole|entire|complete
+1357 town hall
+1358 municipal territory|municipality
+1359 price|prize
+1360 why|for what reason|for the reason that
+1361 if on the contrary
+1362 certainly|admittedly
+1363 fruit
+1364 English
+1365 meal
+1366 establish
+1367 put away|park|store
+1368 user
+1369 cold
+1370 in winter
+1371 celebrate with a ceremony
+1372 machine
+1373 director|governor
+1374 tin|can
+1375 invite
+1376 educate|bring up
+1377 usually|be in the habit of
+1378 circumstance
+1379 competition|event|tournament
+1380 condition
+1381 lamp
+1382 lantern
+1383 at least
+1384 and/or
+1385 far from
+1386 dwelling place
+1387 in the middle of|in mid-
+1388 be aware of
+1389 by|on|multiplied by
+1390 party|celebration|holiday
+1391 just after
+1392 along|following
+1393 greet|salute
+1394 feel good|be well
+1395 age
+1396 inside|inner part
+1397 work on|work at
+1398 lock up|confine
+1399 installation|setting up
+1400 bath|putting into water
+1401 enter|go into
+1402 write down|inscribe
+1403 statue
+1404 give a lecture on
+1405 long ago|in the distant past|formerly
+1406 nine
+1407 desert|uninhabited place
+1408 slave
+1409 equal|equivalent
+1410 painting
+1411 from where|since when
+1412 divine
+1413 more important
+1414 address
+1415 to such a degree|to such a level
+1416 express
+1417 recent
+1418 way|street
+1419 ears
+1420 grain|caryopsis
+1421 aristocrat|noble
+1422 low
+1423 friend|mate|comrade
+1424 July
+1425 sensation|perception|feeling
+1426 own|individual
+1427 manatee
+1428 help|aid
+1429 force|oblige
+1430 dynasty
+1431 tell|narrate
+1432 outrage|make indignant
+1433 muscle
+1434 across|through
+1435 authorities
+1436 narcissus|daffodil
+1437 on the right|to the right
+1438 in the east
+1439 chair
+1440 childhood
+1441 plant
+1442 teenager|adolescent
+1443 activist|militant
+1444 school
+1445 economy
+1446 carry out|perform|do
+1447 massacre
+1448 keep prisoner|lock up|detain
+1449 cosmic|of the universe
+1450 frozen
+1451 field
+1452 wash|clean
+1453 shutter|flap
+1454 listen to
+1455 fire
+1456 sunrise
+1457 at the end of
+1458 be
+1459 by dint of
+1460 today's|of today
+1461 sport
+1462 in the south-east of
+1463 pleased|satisfied
+1464 in the north-east of
+1465 access
+1466 surrounded by|in the space enclosed by
+1467 immediately|at this instant
+1468 refuse
+1469 list
+1470 keep|preserve
+1471 point of view|opinion
+1472 contrary to|contrary to what
+1473 unlike|contrary to
+1474 on the contrary
+1475 # Negative focus particle.
+1476 refer to
+1477 sock
+1478 order|tidiness
+1479 rope|cord
+1480 circuit|tour
+1481 theatre
+1482 grass|herb
+1483 major race
+1484 small town
+1485 metro station
+1486 penal colony
+1487 originally
+1488 home|family home
+1489 servant
+1490 Belgium
+1491 Tanzania
+1492 Armenia
+1493 wet|damp|humid
+1494 murder|assassinate
+1495 light energy
+1496 be ill
+1497 fifth
+1498 very different
+1499 round
+1500 something else
+1501 express|formal
+1502 effort
+1503 collapse
+1504 tray|plateau
+1505 from here
+1506 clue|index
+1507 bread
+1508 rhinoceros
+1509 essential
+1510 wing|side part
+1511 change
+1512 anyone
+1513 star
+1514 live on
+1515 way of life
+1516 butterfly
+1517 shelter|house
+1518 icon
+1519 joke|practise humour
+1520 beautiful|handsome
+1521 as many as possible|a maximum of
+1522 extraordinary
+1523 academy
+1524 sharp bend
+1525 countless|an immense number of
+1526 silver|money
+1527 tomorrow|in the future
+1528 strange
+1529 like to eat|be inclined to eat
+1530 like|love
+1531 merchant
+1532 pebble
+1533 answer|reply
+1534 subscriber
+1535 subscribe
+1536 exactly|precisely
+1537 confiscate
+1538 court|tribunal
+1539 demonstration|event
+1540 use|usage
+1541 seed
+1542 be cold|feel cold
+1543 function
+1544 towel|napkin
+1545 elephant
+1546 be healthy|be well
+1547 branch
+1548 south-east of
+1549 understanding|comprehension
+1550 elegant|distinguished|well-dressed
+1551 determine|define
+1552 enormous|imposing|massive
+1553 have serious doubts about
+1554 ordinary|usual
+1555 usually|ordinarily
+1556 giant|gigantic|immense
+1557 factory
+1558 pronoun
+1559 nickname
+1560 edible fruit
+1561 chin
+1562 general|overall
+1563 order|command
+1564 bust
+1565 abandon|desert
+1566 just before
+1567 recognise
+1568 eat too much of|gorge on
+1569 speed|rapidity
+1570 private party|celebration
+1571 appreciate|value
+1572 reception
+1573 pit
+1574 along|following
+1575 brain
+1576 rival
+1577 dream of|dream about
+1578 intimate|deep
+1579 deeply|intimately
+1580 fall in love at first sight with
+1581 text
+1582 stain|spot
+1583 existence
+1584 colour
+1585 symbol
+1586 slavery
+1587 elect
+1588 face|confront
+1589 behave|act as
+1590 place
+1591 more
+1592 mostly|for the most part
+1593 ski area|set of ski slopes
+1594 toe
+1595 fall
+1596 axis
+1597 struggle|fight
+1598 judgement
+1599 video maker
+1600 special|unusual|particular
+1601 address
+1602 whale
+1603 night
+1604 same|similar|alike
+1605 troop|troupe
+1606 saucepan
+1607 rain
+1608 expression
+1609 sheep
+1610 engender|give birth to|give rise to
+1611 number zero
+1612 principle
+1613 tend towards
+1614 show a tendency towards
+1615 bones|skeleton
+1616 current|present
+1617 currently|at present
+1618 band|strip
+1619 move
+1620 pay attention to
+1621 base|basis
+1622 player
+1623 either|or
+1624 fish
+1625 Austrian
+1626 counting|count
+1627 census
+1628 clean
+1629 rock
+1630 Portuguese
+1631 pink
+1632 field
+1633 status
+1634 creative
+1635 this evening|tonight
+1636 rare
+1637 false
+1638 can notice|can observe
+1639 can eat
+1640 hang|suspend
+1641 depend on
+1642 assert|affirm
+1643 October
+1644 popular|of the people
+1645 audience|public
+1646 exploitation|operation
+1647 state
+1648 team
+1649 mean|signify
+1650 writing
+1651 tooth
+1652 choir|chorus
+1653 harmony|supreme principle
+1654 plant
+1655 respect
+1656 leitmotif
+1657 territory
+1658 hunting|hunt
+1659 brand|mark
+1660 be done with
+1661 put an end to
+1662 relate to|concern|have a link with
+1663 rest
+1664 invade
+1665 bicycle|bike
+1666 time|occasion
+1667 pond
+1668 evolution
+1669 flow
+1670 zebra
+1671 bring
+1672 motorway
+1673 construction|building
+1674 child
+1675 notch
+1676 smoke
+1677 destroy
+1678 slowly
+1679 without|unaccompanied by
+1680 wine
+1681 reference
+1682 shoe
+1683 for a moment
+1684 armadillo
+1685 product
+1686 poor
+1687 confess|admit
+1688 metropolitan
+1689 perishing|dying
+1690 art
+1691 husband|wife|spouse
+1692 scrutinise
+1693 count on|expect
+1694 dirty|soiled
+1695 forbid|prohibit
+1696 Germany
+1697 Algeria
+1698 Lithuania
+1699 Mongolia
+1700 store|stock
+1701 progress|advance
+1702 dear|beloved
+1703 strange dear subscriber
+1704 strange darling
+1705 courtier
+1706 fill
+1707 be hungry
+1708 day|daytime
+1709 clear|light|bright
+1710 ouch!
+1711 weight
+1712 glory
+1713 drive out|expel
+1714 atmosphere
+1715 May
+1716 customer|client
+1717 special
+1718 transform
+1719 manage to|arrive at
+1720 abound|be plentiful
+1721 cemetery
+1722 solar
+1723 flat
+1724 experience|experiment with
+1725 since that time
+1726 jersey|T-shirt
+1727 three years|three-year period
+1728 this one
+1729 at this time|nowadays
+1730 set|group
+1731 to|after|on
+1732 covered
+1733 anything
+1734 fortunately|luckily
+1735 insect
+1736 question|ask
+1737 sand
+1738 gang|group
+1739 pray
+1740 brutish person
+1741 box
+1742 govern|rule
+1743 mist
+1744 fox
+1745 screen
+1746 seduce
+1747 plumage
+1748 cook
+1749 oven
+1750 bay|gulf
+1751 far from it|not at all
+1752 line|stroke
+1753 national territory|country
+1754 in as many places as possible
+1755 ibex
+1756 site|relating to a site
+1757 one hundred
+1758 bottom|buttocks|arse
+1759 pass|give|hand over
+1760 # Refers to the complement of a main clause.
+1761 future
+1762 outside|out of
+1763 detachment
+1764 extraction
+1765 like to be|be inclined to be
+1766 community
+1767 sale
+1768 bank|shore
+1769 swimming pool|pool
+1770 blocking|blockage
+1771 aim|goal
+1772 in reality|in truth
+1773 shoulder
+1774 make|manufacture
+1775 purpose|plan|ambition
+1776 monetary|relating to money
+1777 emblem
+1778 weapon
+1779 Spanish
+1780 cape|headland
+1781 intrigue|astonish|surprise
+1782 spoken word
+1783 trade|profession|job
+1784 luck|chance
+1785 useful
+1786 frequently|usually
+1787 staircase|stairs
+1788 belief|conviction
+1789 populate
+1790 slender|slim
+1791 over|divided by|by
+1792 move|go
+1793 glass
+1794 cross|pass
+1795 plug in|connect
+1796 royal
+1797 reign over
+1798 really|truly
+1799 dress
+1800 south-west of
+1801 soul
+1802 have to work
+1803 station|railway station
+1804 meander
+1805 thanks|thanking
+1806 piece of furniture
+1807 work|function
+1808 heat|warmth
+1809 be hot|be warm
+1810 in summer
+1811 by him|by her|with them as the agent
+1812 armchair
+1813 scissors|pair of scissors
+1814 historian
+1815 manufacture|make
+1816 merge
+1817 many people
+1818 beyond|on the other side of
+1819 possible|conceivable
+1820 loop|buckle|curl
+1821 aspect
+1822 take effect|act
+1823 good
+1824 great success
+1825 victim
+1826 eternal
+1827 Kotava speaker
+1828 bury
+1829 entirely|totally|in full
+1830 deputy|member of parliament
+1831 Christmas
+1832 glue
+1833 cancelled|terminated
+1834 want
+1835 giraffe
+1836 going
+1837 apparently|visibly
+1838 garment|woven item|cloth
+1839 north-east of
+1840 as much|as many
+1841 briefly|succinctly
+1842 beautiful person
+1843 happen|take place|occur
+1844 better
+1845 more and more
+1846 skier
+1847 brave|face|confront
+1848 turn|revolution
+1849 feed on|consume
+1850 use
+1851 download
+1852 criticise
+1853 arms
+1854 useless
+1855 savanna
+1856 charm
+1857 cushion
+1858 half
+1859 blanket|cover
+1860 report|give an account of
+1861 grave|tomb
+1862 empty set|zero time
+1863 committee
+1864 intense
+1865 friendship
+1866 nephews
+1867 ear
+1868 attention
+1869 secondary-school
+1870 element|entity|member
+1871 rays|shelves
+1872 simple
+1873 count
+1874 mad|insane
+1875 oh!
+1876 party
+1877 belong to
+1878 indigenous|native
+1879 peak|height
+1880 seven years
+1881 oak
+1882 particularly
+1883 near it
+1884 composition|component
+1885 compose|make up
+1886 llama
+1887 converse|discuss with
+1888 shield
+1889 grammar
+1890 fat|big
+1891 afterwards|some time later
+1892 cherry
+1893 stone
+1894 apprentice|pupil
+1895 lexicon|dictionary
+1896 archaeologist
+1897 reveal|make known
+1898 estuary
+1899 cross|go through
+1900 love

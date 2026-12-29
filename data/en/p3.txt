@@ -1,0 +1,1500 @@
+1901 dry
+1902 make a mistake about|be wrong about
+1903 be wrong|be mistaken
+1904 can do
+1905 can access
+1906 print
+1907 place|put
+1908 line
+1909 exploit|operate
+1910 time
+1911 crushing|crash
+1912 remember|recall
+1913 plane|aircraft
+1914 ball|dance
+1915 praise|commend
+1916 company|firm
+1917 conjunctions
+1918 be passionate about
+1919 superfluous|surplus|excess
+1920 at the rate of|per
+1921 reputation|renown
+1922 attraction
+1923 write|draft
+1924 mentally|spiritually
+1925 keep|guard
+1926 first director|first governor
+1927 thumb
+1928 crowd
+1929 pupil|student
+1930 teaching|education
+1931 earth|land
+1932 land|plot|ground
+1933 hunt
+1934 spot|locate
+1935 mark
+1936 attend|be present at
+1937 volcano
+1938 lower part|bottom
+1939 violent|brutal
+1940 in the situation where
+1941 foliage|leaves
+1942 bandit
+1943 electricity
+1944 prostitute
+1945 fortune
+1946 appear|become visible
+1947 mollusc
+1948 matter
+1949 trunk
+1950 in good part|sufficiently
+1951 employ|use
+1952 garment|clothes
+1953 in the south of
+1954 approach|come near to
+1955 game|play
+1956 play|play with
+1957 farm
+1958 nephew|niece
+1959 grandfather
+1960 until|until when
+1961 organisation|body
+1962 figure|representation
+1963 before
+1964 click
+1965 in relation to a level
+1966 tidy|put in order
+1967 early
+1968 surface
+1969 Mr|gentleman|sir
+1970 meadow|grassland
+1971 test
+1972 glasses|spectacles
+1973 cock|rooster
+1974 prey
+1975 intend to|aspire to
+1976 plum
+1977 metal
+1978 pipe|tube
+1979 group
+1980 race|breed
+1981 creator|founder
+1982 gently|softly
+1983 decorate|adorn
+1984 perform|represent
+1985 support|back
+1986 Antarctica
+1987 Armenia
+1988 Australia
+1989 Burkina Faso
+1990 China
+1991 Earth
+1992 Turkey
+1993 humidity|dampness
+1994 previous|prior
+1995 confederation
+1996 promote
+1997 ahead of|before
+1998 in small part|slightly
+1999 murderer|assassin
+2000 by day|in the daytime
+2001 fiancé|fiancée
+2002 convention|agreement
+2003 illness|disease
+2004 corner
+2005 loved one
+2006 beat|hit|strike
+2007 physically
+2008 be silent|fall silent
+2009 go around|bypass
+2010 surround|raise around
+2011 steep
+2012 rhythm
+2013 move|shift
+2014 arrival
+2015 Asian
+2016 calm|quiet|peaceful
+2017 calm|tranquillity|peacefulness
+2018 walker|itinerant person
+2019 walk
+2020 African buffalo|cape buffalo
+2021 put|lay|place
+2022 plan|project
+2023 layer|level
+2024 four years|four-year period
+2025 these
+2026 number three
+2027 farm
+2028 three times
+2029 in this case|under these conditions
+2030 benefit from
+2031 body hair|hair
+2032 lichen
+2033 member
+2034 gush|spring up
+2035 path|trail
+2036 barely|just|a tiny bit too much
+2037 prohibit|forbid
+2038 bee
+2039 verse|line of poetry
+2040 food|foodstuff
+2041 cheese
+2042 beast|animal
+2043 cry|weep
+2044 shelter
+2045 encourage|support
+2046 technology
+2047 humour
+2048 mystery
+2049 grape
+2050 wine
+2051 hull|carcass|shell
+2052 our
+2053 technique
+2054 maximum|maximal
+2055 to the highest degree
+2056 as often as possible|almost every time
+2057 # Refers to the subject of a main clause.
+2058 yesterday|the day before
+2059 immense|vast|huge
+2060 immediately
+2061 seat
+2062 skilful|clever
+2063 wheat
+2064 medal
+2065 too few|too little
+2066 secondary|subordinate
+2067 magic|magical
+2068 bus|coach
+2069 expanse|area
+2070 outside|out of
+2071 say goodbye to
+2072 spread|expand
+2073 show|reveal
+2074 extract
+2075 want to look at
+2076 want to
+2077 fight|combat
+2078 award a diploma to
+2079 pay
+2080 contain|hold
+2081 structure
+2082 fascinate|captivate
+2083 sword
+2084 interest
+2085 terrible
+2086 Black person
+2087 devote oneself to
+2088 film
+2089 welcome|receive
+2090 comfort
+2091 request|demand
+2092 game|part
+2093 revolt|uprising
+2094 fire|blaze
+2095 it is necessary that|one must
+2096 ball
+2097 note|ticket
+2098 sink|founder
+2099 blood
+2100 paradise
+2101 reward|prize
+2102 reward
+2103 politics|policy
+2104 politician
+2105 ready
+2106 sorrow|pain
+2107 invent
+2108 bison
+2109 in the morning
+2110 backpack|rucksack
+2111 take refuge|take shelter
+2112 realistic
+2113 take for a walk
+2114 imagine
+2115 feed|nourish
+2116 very powerful|very strong
+2117 lobby|hall
+2118 usually eat
+2119 information
+2120 have to say
+2121 speck of dust
+2122 have to keep
+2123 wild|savage
+2124 unfortunately|alas
+2125 lack|deficit
+2126 be missing from|be absent from
+2127 capture
+2128 verbs
+2129 clear|free
+2130 raid|pillage|devastation
+2131 sex|gender
+2132 move away from
+2133 wheeled land vehicle
+2134 reduced|limited|lesser
+2135 Muslim
+2136 buttercup
+2137 attract
+2138 primate
+2139 conscious|aware
+2140 my
+2141 for a long time
+2142 very young
+2143 search for|be in search of
+2144 just before|shortly before
+2145 turn into|change into
+2146 coincidence
+2147 gather|bring together
+2148 opportunity|occasion
+2149 Kazakh
+2150 tap
+2151 while waiting for
+2152 stir up|incite to revolt
+2153 smile
+2154 hut|cabin
+2155 putting on sale
+2156 interview
+2157 print
+2158 entrance
+2159 inherit
+2160 form|appearance|look
+2161 pick a quarrel with
+2162 all the other
+2163 university campus
+2164 attachment
+2165 lion
+2166 Christmas
+2167 will|wish
+2168 doctor|physician
+2169 once|one time
+2170 face|side
+2171 facing|opposite
+2172 north of
+2173 under
+2174 undergo|suffer
+2175 climate
+2176 arid land|dry land
+2177 paint|painting
+2178 persevere|continue
+2179 more famous
+2180 group|group together
+2181 canon|rule|law
+2182 bottom|background
+2183 cake
+2184 pigment
+2185 lift|elevator
+2186 justice|courts
+2187 specially
+2188 terror|dread
+2189 nor|neither
+2190 negativity|non-being
+2191 ethnic group
+2192 simultaneously|at the same time
+2193 simultaneous|contemporary|concomitant
+2194 the same
+2195 mention
+2196 survive
+2197 objective|goal
+2198 hay
+2199 yet|although
+2200 library
+2201 bookshop
+2202 leg
+2203 snowman
+2204 horns
+2205 # Particle of interrupted action.
+2206 in a friendly way|amicably
+2207 duck
+2208 nephew|niece
+2209 seem|appear
+2210 freely
+2211 pamper|cherish
+2212 pencil
+2213 secondary-school pupil
+2214 need
+2215 conquest
+2216 game
+2217 fisherman|angler
+2218 science
+2219 ice|ice cream
+2220 be right
+2221 individual of a certain kind
+2222 definitive|final
+2223 account
+2224 soak|dip
+2225 nostril
+2226 details
+2227 council|assembly
+2228 rock
+2229 enjoy
+2230 felt|felt-tip pen
+2231 hide|conceal
+2232 parliament
+2233 classify|rank
+2234 spitting machine
+2235 please
+2236 thing
+2237 element
+2238 fact
+2239 phenomenon
+2240 industry
+2241 puny|frail
+2242 behind|after
+2243 located behind|later
+2244 behind it
+2245 after
+2246 stand|be standing
+2247 stone|pebble
+2248 built-up area|agglomeration
+2249 this week
+2250 imagination
+2251 examination|exam
+2252 rarely|seldom
+2253 delta
+2254 administer|manage
+2255 can live
+2256 abuse|misuse
+2257 can use
+2258 can say
+2259 mistake|error
+2260 straight|right
+2261 can publish
+2262 power|ability
+2263 on|switched on|active
+2264 fluid
+2265 vegetation
+2266 assertion|statement
+2267 nineteenth
+2268 twelve
+2269 civilisation
+2270 evening
+2271 by them|with them as the agents
+2272 their
+2273 be thirsty
+2274 have relations with
+2275 execution|carrying out
+2276 attest|certify
+2277 track|runway
+2278 have|bear|comprise
+2279 separate
+2280 arrest
+2281 mean|signify
+2282 almond tree
+2283 seal
+2284 bench
+2285 driver|leader
+2286 attract
+2287 writer
+2288 psyche|spirituality
+2289 currency|coinage
+2290 programme
+2291 left hand
+2292 preside over|chair
+2293 countryside|campaign
+2294 agriculture|farming
+2295 geographer
+2296 hunter
+2297 washing|cleaning
+2298 dandelion
+2299 listener
+2300 sixth
+2301 flame
+2302 being
+2303 at the bottom of|at the foot of
+2304 in case of|if
+2305 twenty-four
+2306 twenty-one days
+2307 pair|couple
+2308 even-toed ungulate
+2309 oil|petroleum
+2310 again
+2311 twice
+2312 pick up|collect
+2313 prosperous
+2314 take care of|look after|treat
+2315 sweep
+2316 complete|fill in
+2317 holy|saint
+2318 liberation|release
+2319 Turkish
+2320 agile|supple
+2321 think about|reflect on
+2322 acquire
+2323 throne
+2324 stadium
+2325 contact
+2326 in the north-west of
+2327 below|underneath
+2328 adopt
+2329 among|within|in the midst of
+2330 famous|renowned
+2331 area|sector|surroundings
+2332 from the point of view of|according to
+2333 shoot at|fire at
+2334 ribbon
+2335 insurrection
+2336 nail|fingernail
+2337 on either side of|on the outside of
+2338 collectively|with others
+2339 out loud|publicly|outwards
+2340 before|previously
+2341 pangolin
+2342 hardly ever|as rarely as possible
+2343 mission
+2344 estate|manor|large house
+2345 longitude
+2346 film
+2347 produce
+2348 wow!
+2349 meadow|pasture
+2350 sacrifice
+2351 degraded remains of something
+2352 bean
+2353 lean|bend down
+2354 inn
+2355 affiliation|membership
+2356 adapt
+2357 award
+2358 episode
+2359 pale
+2360 Argentina
+2361 Czechia
+2362 Colombia
+2363 Canada
+2364 Latin|Latin person
+2365 Madagascar
+2366 Mali
+2367 Mediterranean
+2368 Mozambique
+2369 New Zealand
+2370 Greenland
+2371 prehistory
+2372 early|precocious
+2373 anticipate
+2374 loved one|darling
+2375 strange|odd|bizarre
+2376 resist
+2377 characterise|determine
+2378 murder|assassination
+2379 carrot
+2380 day
+2381 check|verify
+2382 container
+2383 fall
+2384 surprise
+2385 love
+2386 piece of bark
+2387 feel through the skin
+2388 physicist
+2389 lean on|lean against
+2390 depth
+2391 solitary|lonely
+2392 eighth
+2393 devastate|ravage
+2394 specific
+2395 vary
+2396 breaking|breakage
+2397 final|terminal
+2398 all in all|all things considered
+2399 trouble|difficulty|problem
+2400 yesterday
+2401 differently
+2402 argh!
+2403 another|someone else
+2404 finishing line
+2405 arriving person|newcomer
+2406 involve|imply
+2407 donkeys
+2408 worship
+2409 cap
+2410 radiance|influence
+2411 humankind|humanity
+2412 light
+2413 lead to|train|drag along
+2414 from there
+2415 skin|peel|flay
+2416 this way|through here
+2417 until this time|until then
+2418 absolute
+2419 reading
+2420 reader
+2421 regularly
+2422 essentially
+2423 irony
+2424 undergrowth|scrub
+2425 scrubland
+2426 cover
+2427 change
+2428 events
+2429 ladder|scale
+2430 deliver
+2431 scandal
+2432 banana plantation
+2433 coast|seaboard|shoreline
+2434 sailor
+2435 clandestine|secret
+2436 responsible
+2437 living room|lounge
+2438 be shipwrecked
+2439 jam
+2440 compartment
+2441 camp|campsite
+2442 feather|pen
+2443 fastening|closing system
+2444 convince
+2445 persuade
+2446 cooking
+2447 cooker|stove
+2448 cook
+2449 degree Celsius
+2450 vine|grapevine
+2451 nation
+2452 flesh
+2453 region|land
+2454 smell|odour
+2455 trout
+2456 demonstration|proof
+2457 demonstrate|prove
+2458 singing|song
+2459 song
+2460 as|in step with
+2461 who|the one who|which
+2462 one thousand
+2463 peninsula
+2464 arrange|lay out
+2465 award a medal to
+2466 possession
+2467 repair|mend
+2468 re-educate|relearn
+2469 future
+2470 next year
+2471 the next day|tomorrow
+2472 export|carry off
+2473 breathe out|expire
+2474 part with|leave|abandon
+2475 exit|way out
+2476 observation
+2477 # Spoken closing quotation mark: the speaker gives no opinion on what they quote.
+2478 # Spoken closing quotation mark: the speaker has a negative opinion of what they quote.
+2479 hood
+2480 like to eat
+2481 like to buy|be inclined to buy
+2482 like to see|be inclined to see
+2483 working-class|worker
+2484 communist
+2485 seller|salesperson
+2486 flatmate|roommate
+2487 substance
+2488 agree with
+2489 threaten
+2490 easy
+2491 analysis
+2492 quality
+2493 interest
+2494 answer|reply
+2495 varnish
+2496 greenhouse
+2497 relevant
+2498 hat
+2499 disguise
+2500 preparation
+2501 salty|salted
+2502 devote|use
+2503 block
+2504 permanent
+2505 break
+2506 welcome|reception
+2507 watch over|monitor
+2508 game of chance
+2509 dive|plunge
+2510 opportunity
+2511 rebel
+2512 social
+2513 coffee-tree
+2514 coffee|relating to coffee
+2515 roe deer
+2516 sermon
+2517 officer
+2518 seed
+2519 sow
+2520 master
+2521 open|open up
+2522 winter|wintry
+2523 harsh|tough
+2524 brutal
+2525 pumpkin
+2526 ceremony
+2527 talents
+2528 mass
+2529 prison
+2530 fort|fortress
+2531 French
+2532 disaster
+2533 session
+2534 exercise|training
+2535 train|exercise
+2536 bother|disturb|hinder
+2537 education|upbringing
+2538 spread|propagate
+2539 vault|arch
+2540 war|relating to war
+2541 warrior
+2542 maze|labyrinth
+2543 powerful|strong
+2544 power|strength
+2545 habit
+2546 usually create
+2547 usually heat
+2548 save|rescue
+2549 link|bind
+2550 have to breathe out
+2551 have to use
+2552 thing to colour in
+2553 communication
+2554 communicate
+2555 woolly hat|bonnet
+2556 crime|criminal act
+2557 have to keep
+2558 walk|stroll
+2559 jump
+2560 kilogram
+2561 taste|flavour
+2562 taste
+2563 masterpiece
+2564 intellectual
+2565 intellectual
+2566 can understand
+2567 can|know how to
+2568 scholar|learned person
+2569 giant
+2570 work well
+2571 envisage|imagine
+2572 opt for|decide on
+2573 pronouns
+2574 nicknames
+2575 supreme
+2576 distant|far away
+2577 doubt
+2578 blade
+2579 leg|paw
+2580 total absence|missing items
+2581 brush
+2582 bronze
+2583 person of a fief
+2584 many other
+2585 young person
+2586 youth|young people
+2587 youth|time of youth
+2588 excavation|search
+2589 exhibit|show off|display
+2590 throw
+2591 breathe
+2592 link|connect
+2593 exceed|overtake
+2594 past|via the other side of
+2595 speech act
+2596 translate into Kotava
+2597 reach|go as far as
+2598 reach|go as far as
+2599 possibilities
+2600 suit|be suitable for
+2601 market|fair
+2602 plague
+2603 patience
+2604 carry out a coup against
+2605 oppose
+2606 decree
+2607 diary|agenda
+2608 succeed in
+2609 well-being
+2610 delicious|exquisite|tasty
+2611 slide|slip
+2612 execute|kill
+2613 birth
+2614 conflict
+2615 import|bring in
+2616 breathe in|inspire
+2617 heir
+2618 once
+2619 put in|insert|introduce
+2620 ban|place under interdict
+2621 take|lead|induce
+2622 totality|whole
+2623 in Kotava
+2624 use of Kotava|study of Kotava
+2625 take action for|go into action for
+2626 roll|roller
+2627 joke
+2628 on condition of|subject to
+2629 tender|affectionate
+2630 claim|demand
+2631 colour in
+2632 perform|exercise|fulfil
+2633 domestic servant
+2634 task|job
+2635 wear a little|damage slightly
+2636 for a certain time
+2637 face
+2638 deserted|uninhabited
+2639 just before|shortly before
+2640 music
+2641 musical instrument
+2642 musician
+2643 rabbit
+2644 election
+2645 macaque
+2646 coat
+2647 house
+2648 have the impression
+2649 cardboard|cardboard box
+2650 movement|mechanism
+2651 constantly moving
+2652 longer
+2653 rather than|in preference to
+2654 longer|for a longer time
+2655 most of the time
+2656 majority|main part
+2657 skiing
+2658 fall
+2659 basically|in substance
+2660 square
+2661 arm
+2662 raise|lift
+2663 admirable|remarkable
+2664 since then|from then on
+2665 in the Malian way
+2666 leave|depart from
+2667 departure|leaving
+2668 judge
+2669 criticism|review
+2670 means|way
+2671 not depend on
+2672 ankle
+2673 unofficial
+2674 all night
+2675 argue with|quarrel with
+2676 adult
+2677 identical|similar
+2678 herd|flock
+2679 the same person
+2680 in the same era
+2681 of the same name|homonymous
+2682 conviction
+2683 spontaneously
+2684 golden
+2685 cover|roofing
+2686 small port
+2687 modest
+2688 lasting rain
+2689 acceptance
+2690 clear|intelligible
+2691 memory
+2692 dissertation|essay
+2693 birth
+2694 be born
+2695 native
+2696 demonstration|showing
+2697 phase
+2698 grieve|be sad
+2699 prove to be|turn out to be
+2700 narrow|cramped
+2701 frequentation|company
+2702 at present|in our time
+2703 recently
+2704 manuscript
+2705 free
+2706 wonder
+2707 home|residence
+2708 need
+2709 hard|tough
+2710 conqueror
+2711 harshly|hard
+2712 pursuit
+2713 pursue|chase
+2714 highly|loftily
+2715 summit|elite|height
+2716 not only
+2717 generation
+2718 quote|cite
+2719 negotiate
+2720 native
+2721 nightingale
+2722 senses
+2723 the five senses
+2724 identification|recognition
+2725 particular
+2726 tarsier
+2727 incite|encourage
+2728 natural thing|natural element
+2729 Polish
+2730 painful|arduous
+2731 lawn
+2732 conversation|discussion
+2733 consecutive
+2734 swim
+2735 classical|ancient
+2736 wet
+2737 antelope
+2738 stained-glass window
+2739 admiral
+2740 in accordance with
+2741 rock
+2742 select
+2743 currently|at present|now
+2744 have fun
+2745 across|through
+2746 transport|carry
+2747 cross
+2748 marvellous|wonderful
+2749 theory
+2750 have ideas
+2751 curiosity
+2752 administration|government office
+2753 break|pause
+2754 take a break in
+2755 fairly dry
+2756 can look at
+2757 right
+2758 can choose|can decide on
+2759 can catch sight of
+2760 have the right to use
+2761 direct
+2762 can help
+2763 Russian
+2764 vegetable
+2765 bad
+2766 can find
+2767 can see well
+2768 can reach|can climb up to
+2769 call
+2770 printing works|printing
+2771 from|right from the start of
+2772 bear
+2773 piece of chocolate
+2774 frog
+2775 fourteen
+2776 seventeen
+2777 sixteen
+2778 number twelve
+2779 twelfth
+2780 public
+2781 November
+2782 be an activist in
+2783 comment on
+2784 medicine
+2785 enthusiasm
+2786 airport
+2787 perspective|prospect
+2788 turn|rank
+2789 feed
+2790 folds
+2791 state|relating to the state
+2792 choice
+2793 mathematics
+2794 all in all|all things considered
+2795 operation
+2796 later|in the near future
+2797 dance
+2798 dancing
+2799 windmill
+2800 zoo
+2801 secretary
+2802 follow|tail|spy on
+2803 constitution
+2804 cardiac|of the heart
+2805 software|computer program
+2806 program
+2807 left foot
+2808 respect
+2809 avoidance
+2810 avoid
+2811 terrace
+2812 pottery
+2813 reflect
+2814 success
+2815 solution
+2816 rebel
+2817 draw up official documents
+2818 complete|finish
+2819 sixty
+2820 six years|six-year period
+2821 at the top of
+2822 upper part|top
+2823 rise|increase
+2824 slender|thin|slight
+2825 attitude
+2826 remove|take away|lift
+2827 supply|provide
+2828 fix|fasten
+2829 discreet
+2830 pronounce
+2831 quantity
+2832 how many?|how much?
+2833 which one|one of the two
+2834 February
+2835 cycle|use a bicycle
+2836 ship|vessel
+2837 philosophy
+2838 electric
+2839 detached house|pavilion
+2840 sea eagle
+2841 upside down|back to front
+2842 key
+2843 speck of dust
+2844 martyr
+2845 whiten|make white
+2846 luggage|baggage
+2847 energise
+2848 strengthen|reinforce
+2849 making supple|loosening up
+2850 complete
+2851 mail|post
+2852 strive to|work hard at
+2853 leave|holiday
+2854 subject
+2855 pass the time
+2856 job|employment|use
+2857 proverb
+2858 athlete|sportsperson
+2859 gym|sports hall
+2860 do sport
+2861 point|tip
+2862 goal|point
+2863 stomach
+2864 in the south-west of
+2865 documentary
+2866 passing underneath|under
+2867 upper|located above
+2868 dawn
+2869 combine|ally
+2870 understand|grasp
+2871 seize|attack
+2872 adoption
+2873 launch|throw
+2874 bring|bring along
+2875 in the upper part of
+2876 catch up with|join
+2877 electronic or mechanical toy
+2878 architecture
+2879 mezzanine
+2880 shelf|set of shelves
+2881 child|childlike
+2882 grandson|granddaughter|grandchild
+2883 lodge|dressing room
+2884 homeland|native country
+2885 value
+2886 yes (on the contrary)|no
+2887 innocent
+2888 in contradiction with|unrelated to
+2889 but not|but without
+2890 it would be bad if|it would be better not to
+2891 colonel
+2892 generosity|kindness
+2893 potato
+2894 abound|teem
+2895 be afraid
+2896 as few as possible|a minimum of
+2897 running race
+2898 calm
+2899 mythology|study of myths and legends
+2900 parental|related
+2901 level
+2902 splendid|magnificent
+2903 passing between
+2904 pledge|promise|engage
+2905 sharing|division
+2906 continue|carry on
+2907 harvest
+2908 knife
+2909 marsh|swamp
+2910 cathedral
+2911 impediment|prevention
+2912 civil|civilian
+2913 galliform|landfowl
+2914 pullets
+2915 meteor
+2916 oops!
+2917 frame|setting
+2918 gift|present
+2919 luminous|bright
+2920 be on strike
+2921 coal
+2922 play a role in
+2923 residue|remainder
+2924 café|bar
+2925 chimpanzee
+2926 horizon
+2927 be angry
+2928 importance|strength
+2929 reach|climb up to
+2930 drawing
+2931 birds|the bird world
+2932 ornithological
+2933 Alaska
+2934 Angola
+2935 Gabon
+2936 Kenya
+2937 Morocco
+2938 Occitania
+2939 Poland
+2940 Portugal
+2941 Swede
+2942 Croatia
+2943 alphabet
+2944 too humid
+2945 jug|pitcher
+2946 ancestor
+2947 predict
+2948 before|previously
+2949 forecast|prediction
+2950 located in front
+2951 progress|make progress
+2952 few things|little
+2953 few in number|in small quantity
+2954 atrophy|shrink
+2955 firm|hard
+2956 resistance
+2957 light up|illuminate
+2958 kind|helpful
+2959 being ill
+2960 stun|astonish
+2961 tickle
+2962 bark
+2963 physical|bodily
+2964 five years|five-year period
+2965 lasting five years
+2966 five years old
+2967 lawyer
+2968 difference
+2969 broadcast|spread
+2970 turn around|go round
+2971 going around
+2972 character|manner
+2973 athletics stadium
+2974 number eight
+2975 mix|blend
+2976 specifically
+2977 Saudi
+2978 boredom|weariness
+2979 amateur
+2980 Armenian
+2981 anarchist
+2982 transformation
+2983 invoice|bill
+2984 doing|making
+2985 dormouse
+2986 chest|breast
+2987 stele
+2988 brood
+2989 linguistic encyclopaedia
+2990 pedestrian light
+2991 iron
+2992 knee
+2993 will|testament
+2994 experimentation
+2995 worthy|dignified
+2996 dignity
+2997 reserve|intend
+2998 gladly|with pleasure
+2999 sculpt
+3000 that time|on other occasions
+3001 straw
+3002 three hundred
+3003 odd-toed ungulate
+3004 cubic
+3005 clear|rid
+3006 white thing
+3007 white|the colour white
+3008 gendarme|police officer
+3009 vicuña
+3010 pilgrim
+3011 drop
+3012 group|relating to a set
+3013 frequency
+3014 big neck
+3015 banana
+3016 attack|assassination attempt
+3017 marmot
+3018 treaty|treatise
+3019 yellow|the colour yellow
+3020 beehive
+3021 fertile land
+3022 compete for|contribute to
+3023 beginning|starting
+3024 loris
+3025 panel|sign
+3026 soon
+3027 sugar
+3028 in relation to a shelter
+3029 hill|height
+3030 vote in
+3031 pay tribute to
+3032 medicinal substance|drug
+3033 challenge
+3034 closing|closure
+3035 small fastening
+3036 pig
+3037 isolated|remote
+3038 prototype
+3039 elaboration|composition
+3040 accuse|implicate
+3041 carrying basket|carrying tool
+3042 cooking
+3043 frustrate
+3044 sparkle|fizz
+3045 a million years
+3046 million
+3047 trace|draw
+3048 vision
+3049 dread|fear|be afraid of
+3050 clean|clear
+3051 at most|to the maximum
+3052 brood|hatch
+3053 duke
+3054 detention|possession
+3055 motive|pattern
+3056 be due to|result from
+3057 past
+3058 designate|appoint
+3059 hillside|slope
+3060 deposit|put down
+3061 lie|rest
+3062 name|call|nickname
+3063 seats
+3064 seat|siege
+3065 solid
+3066 chance|fortuitous
+3067 # Enclitic of the particles di and gin.
+3068 attack
+3069 regeneration|rebirth
+3070 setting off again|departure back
+3071 take back|recover
+3072 again|once more
+3073 give back|return
+3074 demand|require
+3075 trial|process
+3076 trust|rely on
+3077 toilet|WC
+3078 cut|trim|carve
+3079 emigrate from
+3080 move out of
+3081 banish|send away|exile
+3082 observe carefully
+3083 observer
+3084 order|command
+3085 want to sleep|be sleepy
+3086 wish to thank
+3087 like to say|be inclined to say
+3088 like to drink|be inclined to drink
+3089 love|like
+3090 diplomat
+3091 payment
+3092 canteen
+3093 market
+3094 comparison
+3095 compare
+3096 include|contain
+3097 with what|with which
+3098 collect
+3099 deliberate|intentional
+3100 loss
+3101 easy thing|ease
+3102 level with it
+3103 good quality|virtue
+3104 answer|reply
+3105 answer|reply to
+3106 as if
+3107 endlessly|non-stop
+3108 terror
+3109 give up|renounce
+3110 catch
+3111 time limit|delay
+3112 set|whole
+3113 disguise|costume
+3114 get ready for|be ready for
+3115 get lost
+3116 baccalaureate|school-leaving exam
+3117 end|heel|stub
+3118 flanks|sides
+3119 mole
+3120 cinema
+3121 mirror
+3122 breaking|breakage
+3123 female flower
+3124 English
+3125 surveillance|supervision
+3126 positive integer
+3127 make money|speculate on
+3128 filtering machine
+3129 diving|dive
+3130 European
+3131 date
+3132 island group
+3133 illustrator|illuminator
+3134 small bag
+3135 float
+3136 reform|reshuffle
+3137 sweet|candy
+3138 blue|the colour blue
+3139 treat|delight
+3140 sowing
+3141 hole
+3142 strict|rigorous
+3143 domination
+3144 control|be master of
+3145 dominate
+3146 open
+3147 harshly|with difficulty
+3148 lure|deceive
+3149 offering|gift
+3150 pathetic|moving
+3151 prison
+3152 briefly|summarily
+3153 mountain range|massif
+3154 believe that one|think that one
+3155 vice
+3156 cadence|rhythm
+3157 think one sees
+3158 settlement|populating
+3159 finance|fund
+3160 proboscidean
+3161 sad
+3162 good parent
+3163 federation
+3164 place oneself|settle
+3165 heavy
+3166 twig
+3167 steam|vapour
+3168 be late|delay
+3169 reign
+3170 morning
+3171 breakfast cereal
+3172 rear|back part
+3173 radial zone between G and A
+3174 delicate person|refined person
+3175 diversity
+3176 cling to
+3177 realism
+3178 fine|thin
+3179 angle
+3180 post|pole
+3181 imagination
+3182 walk|stroll
+3183 imagine|picture
+3184 usually wear|usually carry
+3185 usually take place|usually happen
+3186 usually use
+3187 commonly|frequently
+3188 usually drink
+3189 tolerate
+3190 plaster object
+3191 support|upkeep
+3192 bourgeois
+3193 vast|extensive|immense
+3194 link|bond
+3195 have to change
+3196 commit a crime
+3197 have to take
+3198 duty|obligation
+3199 dust
+3200 have to choose
+3201 have to wash|have to clean
+3202 wild animal
+3203 miss|lack
+3204 verb
+3205 help|rescue
+3206 engraving
+3207 can play the violin
+3208 bring to heel|subdue
+3209 can speak Kotava
+3210 know a little
+3211 grrr!
+3212 old age
+3213 refrigerator|fridge
+3214 patriotic
+3215 speak to|address
+3216 chess piece
+3217 manufactured items
+3218 be too hot
+3219 heatwave
+3220 brother-in-law|sister-in-law
+3221 marketplace|place of exchange
+3222 replace|substitute
+3223 sexual relations
+3224 cut|trim|carve
+3225 hate|detest
+3226 orchard
+3227 piece of wood
+3228 maize|corn
+3229 restriction|reduction
+3230 bequeath
+3231 in the centre of|in the middle of
+3232 fence|barrier
+3233 in the centre-west of
+3234 eye
+3235 shadow|shade
+3236 in the shade
+3237 target
+3238 last
+3239 conscious person
+3240 large-scale|in large quantity
+3241 in large numbers|in large quantity
+3242 double
+3243 stay
+3244 festive
+3245 search|dig through
+3246 break|break off
+3247 success|successful outcome
+3248 succeed in|carry through
+3249 in front of
+3250 gather|bring together
+3251 behind
+3252 behind
+3253 hip
+3254 gratitude|recognition
+3255 overthinking
+3256 meeting|encounter
+3257 appointment|meeting
+3258 waiting
+3259 suitable|appropriate
+3260 resume|take up again
+3261 detect
+3262 tell|recount
+3263 purity
+3264 element|individual|specimen
+3265 downstream of|lower than
+3266 alas
+3267 rejoin|join
+3268 at the same time as
+3269 on the east bank of
+3270 scarlet
+3271 effective|efficient
+3272 effectiveness|efficiency
+3273 selfishness|egoism
+3274 unlike|contrary to
+3275 well
+3276 eagle
+3277 without limit
+3278 limit|delimit
+3279 orchestra
+3280 fear
+3281 age|relating to age
+3282 hesitate about
+3283 dreams
+3284 light|illuminate
+3285 town mansion|private mansion
+3286 inspection
+3287 include
+3288 contain|hold
+3289 entity
+3290 appoint to the position of
+3291 attract
+3292 install|set up
+3293 assembly
+3294 entrance|entry
+3295 chest|trunk
+3296 dock|harbour basin
+3297 Colombian
+3298 honey
+3299 cheerful|joyful
+3300 tone
+3301 take|seize
+3302 place under protection
+3303 emotion
+3304 thatched cottage
+3305 claw|fang
+3306 universal
+3307 every year
+3308 in all situations|in all circumstances
+3309 serve
+3310 put oneself at the service of
+3311 wander
+3312 roulette|small wheel
+3313 leopard|panther
+3314 rather|more precisely
+3315 conditions
+3316 side
+3317 ribs
+3318 Christianity
+3319 confer
+3320 hoof|clog
+3321 volume
+3322 echo
+3323 suicide
+3324 drainage basin
+3325 rich person
+3326 clay
+3327 courtyard|outside
+3328 hell
+3329 lip
+3330 domestic|household
+3331 cable
+3332 manage to persuade|manage to convince
+3333 latitude
+3334 passage
+3335 a certain person
+3336 balance line
+3337 make grow|increase
+3338 nudity
+3339 less easy
+3340 minority|small part
+3341 former|of old|ancient
+3342 walrus
+3343 front|front part
+3344 facade
+3345 ninth
+3346 silk
+3347 squat|occupy illegally
+3348 musical practice|music-making
+3349 play music
+3350 jealousy
+3351 as well as|just as much as
+3352 besides|as well
+3353 pictorial|relating to painting
+3354 drawing of water
+3355 obstacle
+3356 very beautiful|very pretty
+3357 ongoing action|current fact
+3358 area
+3359 move|shift
+3360 rather than|in preference to
+3361 higher|taller
+3362 easier
+3363 older
+3364 happier
+3365 addition
+3366 bigger|fatter
+3367 noise
+3368 ski
+3369 more powerful
+3370 further
+3371 most of the time|most often
+3372 tomato
+3373 sublime
+3374 beard
+3375 grey|the colour grey
+3376 gallery|passage
+3377 purchase
+3378 improvise
+3379 chapter
+3380 acrobatics
+3381 follow|respect|comply with
+3382 act accordingly for|intervene in
+3383 from|since
+3384 rebuild
+3385 judge
+3386 in such a way
+3387 width
+3388 curtain
+3389 microwave
+3390 mountain|relating to a mount
+3391 mountainous region
+3392 nor|neither
+3393 subconscious
+3394 uncertainty
+3395 feel sick|be nauseous
+3396 average|medium
+3397 lend
+3398 ant
+3399 underwater vehicle|submarine
+3400 culture|cultivation

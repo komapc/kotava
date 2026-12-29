@@ -1,0 +1,700 @@
+1 # Preposition marking the direct object.
+2 of|to|by
+3 be
+4 and
+5 in|at|inside
+6 # Passive voice particle.
+7 this|the former
+8 of|to
+9 during|for|in
+10 he|she|it
+11 that|the fact that
+12 by|from
+13 # Particle of prior (completed) action.
+14 be|be located|stand
+15 for|in order to
+16 not|do not
+17 of|to|with
+18 and
+19 # Conjunction introducing a substitutive apposition.
+20 letter i
+21 # Particle of later (upcoming) action.
+22 worth|for|of
+23 picture|canvas|painting
+24 and
+25 into|to|inside
+26 his|her|its
+27 to
+28 and|and then
+29 thing|flat surface|flat
+30 at|at the time of
+31 paint
+32 I
+33 me
+34 with|in the company of
+35 plus
+36 now|currently|at present
+37 also|too|again
+38 the
+39 the one
+40 this
+41 by means of|by|with
+42 by|of|through
+43 my|mine
+44 some|several
+45 and/or
+46 and so
+47 when|the time when
+48 and so
+49 oneself|himself|herself
+50 it would be
+51 you (singular)
+52 you (singular)
+53 and|but|but also
+54 his|her|its
+55 city|town
+56 please
+57 device|apparatus
+58 a|one of the
+59 one|one who
+60 # Relative future particle.
+61 two
+62 in|in the manner of|like
+63 imaginatively|fancifully
+64 and|but|but also
+65 on
+66 then|so
+67 each|every
+68 since|from|starting from
+69 your|yours
+70 be
+71 family
+72 # Go on! I tell you! I insist! (emphatic imperative).
+73 carry out|make
+74 they|them
+75 other
+76 against
+77 if|in case
+78 where|up to where
+79 and
+80 or
+81 # Positive focus particle.
+82 first
+83 many|much
+84 and|and then
+85 because|for|as
+86 then
+87 about|on|of
+88 municipality|commune
+89 for|pro|for the benefit of
+90 here is
+91 province
+92 France
+93 # Yes/no question particle.
+94 because|for|as
+95 sea
+96 island
+97 certain|a certain
+98 during|throughout
+99 prosperity
+100 live|dwell
+101 Russian
+102 French
+103 child|son|daughter
+104 canvas|cloth
+105 only
+106 first|firstly|for the first time
+107 species|kind
+108 that
+109 near|close to|towards
+110 about|more or less
+111 can|be able to
+112 know
+113 life
+114 century
+115 video
+116 river
+117 novel
+118 # Particle of instantaneous action.
+119 letter v
+120 population
+121 start to|begin to
+122 # Particle of continuous action.
+123 region
+124 by virtue of|following|as a consequence of
+125 at the time of|during
+126 be born|come into life
+127 at the home of|among
+128 our
+129 publish
+130 three
+131 go|move
+132 water
+133 as|in the capacity of
+134 in addition|more
+135 one|a single
+136 village
+137 no longer
+138 here|in this place
+139 world
+140 that|the latter
+141 portrait
+142 station
+143 like|equal to
+144 like|in the manner of|following the example of
+145 person|individual
+146 yes|indeed|in truth
+147 with the aim that|why|so that
+148 usually|be in the habit of
+149 near|towards
+150 new
+151 father
+152 complete|whole
+153 human|human being
+154 # Particle of relative completion.
+155 archipelago
+156 thing
+157 what|which
+158 even|including
+159 house
+160 for example
+161 Russia
+162 life|living
+163 more
+164 find
+165 until|up to
+166 book
+167 name
+168 of|taken from|extracted from
+169 minus
+170 become
+171 want to
+172 second
+173 body
+174 live
+175 show
+176 according to|for
+177 road|route
+178 at the end of|at the exit of
+179 in French
+180 perhaps|maybe
+181 universe|cosmos
+182 discover
+183 put into a biscuit
+184 of|in
+185 towards|in the direction of
+186 guild|professional order
+187 at the end of|in
+188 do|make
+189 exist
+190 former|ancient
+191 say
+192 die
+193 until|up to
+194 more
+195 such|such as
+196 create
+197 have
+198 against
+199 against|facing|unfavourable to
+200 everything|all
+201 chief town
+202 make a revolution
+203 represent
+204 fewer|less
+205 describe
+206 Kotava
+207 friend
+208 between
+209 oh|well|right
+210 already
+211 by me|with me as the agent
+212 compared with|in comparison with|in reference to
+213 time
+214 # Prefix expressing the complete opposite.
+215 king
+216 through|by way of the inside of
+217 battle|combat
+218 same|that same
+219 own|have
+220 # Preposition introducing an adverb of place (without movement).
+221 river|perennial watercourse
+222 onto|on
+223 thanks to|due to
+224 main|first|governing
+225 law
+226 allow|give permission to
+227 by you|with you as the agent
+228 artist
+229 take place|happen|occur
+230 capital|capital city
+231 career
+232 and|but|but also
+233 including|included
+234 use|make use of
+235 year
+236 museum
+237 today
+238 you (plural)
+239 create|found
+240 probably|likely|surely
+241 another|someone else
+242 mother
+243 flat|apartment
+244 just after
+245 country
+246 version
+247 end|finish
+248 long
+249 there|in that place
+250 flask stopper
+251 god|goddess
+252 hamlet|village|settlement
+253 despite|in spite of
+254 landscape
+255 day
+256 young
+257 along|following
+258 journey|trip
+259 however|nevertheless
+260 ocean
+261 see
+262 rest|remaining part
+263 language
+264 white
+265 work
+266 work
+267 total|whole|entire
+268 university
+269 mammal
+270 take part in
+271 think about
+272 site
+273 back|rear
+274 southern
+275 must|have to
+276 opposite|facing|north of
+277 genus|kind
+278 their
+279 in this way|like this
+280 who|which|the one that
+281 write
+282 situation
+283 important|strong
+284 woman
+285 # Particle of non-ceasing action.
+286 eat
+287 so that|in what way|how
+288 of|from
+289 officially
+290 love
+291 for this reason|that is why
+292 have
+293 file
+294 people|nation
+295 number ten
+296 writer|author
+297 church
+298 study
+299 theme|topic
+300 death|dying
+301 because of|due to
+302 history|story
+303 we|us
+304 it seems|it is said that|apparently
+305 but not|unlike
+306 between
+307 name|call|give a name to
+308 draw
+309 America
+310 in short|in brief|to sum up
+311 alone|only
+312 have|include|comprise
+313 after
+314 era|time
+315 arrest|apprehend
+316 animal
+317 month
+318 look for|seek
+319 feminine|female
+320 look at|watch
+321 money|silver
+322 let|allow
+323 traveller
+324 # Completive voice particle.
+325 teacher
+326 nature
+327 ago
+328 Finland
+329 without
+330 this time
+331 every time|always
+332 from|since
+333 no|none|not one
+334 almost|nearly
+335 power
+336 Africa
+337 in the manner of|following the example of|in the image of
+338 sometimes|from time to time
+339 Italian
+340 help
+341 constitute|make up
+342 ask|request
+343 organise
+344 print|engraving
+345 she|her
+346 source
+347 main|principal
+348 list|count
+349 today|during this day
+350 right|on the right side
+351 ground|soil
+352 I suppose|supposedly|probably
+353 student
+354 run
+355 before
+356 love|like
+357 arrive at|reach
+358 four
+359 destiny|fate
+360 next|following
+361 gallery|exhibition
+362 again|once more
+363 each other|them|themselves
+364 renowned|famous
+365 left
+366 when|at what time|at the time when
+367 on the contrary|certainly not
+368 origin
+369 Englishman|English person
+370 tree
+371 thus|as a result|so
+372 sun
+373 in|made of
+374 brother|sister|sibling
+375 situation
+376 to the home of|among
+377 car|land vehicle|automobile
+378 good heavens!
+379 settle in|settle at
+380 go|move
+381 more|in greater number|in greater quantity
+382 group
+383 port|harbour
+384 seem to be
+385 head
+386 lake
+387 Italian person
+388 few|little
+389 American
+390 third
+391 these
+392 fur|hair|coat
+393 flower
+394 beautiful|pretty
+395 place|location
+396 where|up to where
+397 garden
+398 speak about|talk about
+399 idea|abstract thing
+400 at the end
+401 it would be good if|it would be better if
+402 between
+403 five
+404 other
+405 then|next|afterwards
+406 any|any whatsoever|the least
+407 archipelago
+408 # Particle of resumed, repeated action.
+409 empire
+410 marry
+411 current|in progress
+412 have
+413 spirit|mind
+414 heart
+415 door
+416 district
+417 thematic|relating to a theme
+418 rally|race
+419 route|itinerary
+420 brother
+421 from now on|henceforth
+422 kilometre
+423 and/or
+424 wood
+425 last
+426 often|many times
+427 beyond|on the other side of
+428 up to|to
+429 work
+430 snow
+431 number
+432 be able to see
+433 whereas|while|instead of
+434 rural|peasant
+435 pass|stay
+436 young person|young man|young woman
+437 Colombia
+438 present|introduce
+439 and|and then
+440 at that time
+441 leave|withdraw from
+442 company|firm
+443 under|below
+444 art of painting
+445 as for|regarding|concerning
+446 lux
+447 never|not once
+448 contain|include|hold
+449 reside|live
+450 wait for
+451 it is planned that|normally|it should
+452 moon
+453 to the left of|west of
+454 number one
+455 still|always
+456 intention|ambition|desire
+457 profess|teach
+458 Japanese person
+459 and|and then
+460 school
+461 expedition
+462 window
+463 travel through|cover
+464 parent-in-law|step-parent
+465 pure
+466 success
+467 leave|depart from
+468 mount|mountain
+469 by oneself|-self
+470 wall
+471 creation
+472 message
+473 boat|ship
+474 that is to say|namely
+475 example
+476 among|in the middle of|within
+477 build|erect
+478 light
+479 police
+480 hour
+481 come on!
+482 subject|topic
+483 wear|carry on oneself|be equipped with
+484 short film
+485 newspaper|diary
+486 parent|father|mother
+487 hear|understand
+488 imperial
+489 mountain range|massif
+490 find again|meet again
+491 coast|shore|bank
+492 northern|located in the north
+493 opposite|facing
+494 and so
+495 or
+496 being|a being
+497 at the bottom of|at the foot of
+498 what?
+499 consider|take into account|see as
+500 short
+501 city
+502 visit
+503 Europe
+504 truly|truthfully
+505 sister
+506 various|diverse
+507 war
+508 happiness
+509 collection|set of volumes
+510 someone
+511 university|academic
+512 each one|everyone
+513 rich
+514 painting|painted work
+515 by us|with us as the agents
+516 secondary school|high school
+517 need
+518 food
+519 begin|start
+520 begin|start
+521 area|surface area
+522 stay|remain
+523 give
+524 bird
+525 forest|woods
+526 the most … of all
+527 alone|all alone|by oneself
+528 event|fact
+529 our
+530 good|possession
+531 political
+532 enjoy|benefit from
+533 his|her|its
+534 meet
+535 piece|part|bit
+536 choice|decision
+537 meditation
+538 wait for
+539 add
+540 style
+541 especially|mainly
+542 die|pass away
+543 yet|however
+544 mainly|principally
+545 beach
+546 publish|edit
+547 put|place
+548 circle|club
+549 week
+550 republic
+551 in the north of
+552 building
+553 letter x
+554 because of|owing to
+555 Siberia
+556 Finn|Finnish person
+557 culture
+558 here|in this place
+559 image|picture
+560 instead of|replacing|in exchange for
+561 consciousness|conscience
+562 border|frontier
+563 compared with|in comparison with|in reference to
+564 receive|get
+565 sleep
+566 movement
+567 room|bedroom
+568 book series
+569 number|issue
+570 feel
+571 captain
+572 period
+573 unique|single
+574 uniqueness
+575 end|term
+576 at the end of
+577 natural
+578 live
+579 depict|represent
+580 chicken|cock|hen
+581 direction
+582 cardinal point
+583 prodigious|extraordinary
+584 real|genuine
+585 mouth
+586 at the end of|in|at the mouth of
+587 manage to|arrive at
+588 man|male|boy
+589 feminine side
+590 by this means
+591 to|after|on
+592 it seems to me|I have the impression
+593 welcome
+594 be interested in|show interest in
+595 black
+596 prepare
+597 density
+598 old
+599 personality|character
+600 ox|bovine|cattle
+601 happy
+602 whether|what chance there is
+603 occupy
+604 fear|dread|be afraid of
+605 cause|reason
+606 night
+607 scene|act
+608 take|grab
+609 cause|provoke|bring about
+610 young animal|cub
+611 part
+612 explain
+613 come
+614 society
+615 lead|drive
+616 towards|with regard to
+617 beginning|start
+618 after all|finally|in the end
+619 dog
+620 day|daytime
+621 daily|every day
+622 magazine|journal
+623 character|distinctive feature
+624 religion
+625 ah!
+626 together
+627 we|us
+628 go back to|set off again for
+629 series
+630 energy
+631 open
+632 in the centre of|in the middle of
+633 quickly|rapidly
+634 until now|so far
+635 travel
+636 valley
+637 around|in the vicinity of
+638 or|in other words|also called
+639 apply|use
+640 a story
+641 send
+642 literary work|belles-lettres
+643 unite
+644 form|shape
+645 er!|um!
+646 study
+647 on this side of|short of
+648 forget
+649 international
+650 perish|die
+651 bridge
+652 uncle|aunt
+653 Ukraine
+654 ah|a pity|too bad
+655 around
+656 indicate|designate
+657 system
+658 joy
+659 result|consequence
+660 go out of|leave
+661 blue
+662 believe|be convinced of|be persuaded of
+663 parents
+664 favourite|preferred
+665 big|large|great
+666 hold
+667 central|in the middle
+668 lead|conduct|bring about
+669 path|way
+670 even though|even if
+671 from|from inside
+672 cube
+673 as well as|just as much as
+674 beauty
+675 category
+676 draw|use|make use of
+677 cultivate|grow
+678 rainy season|autumn
+679 dark
+680 tradition
+681 class
+682 love|like
+683 caress
+684 happen|occur
+685 January
+686 teach
+687 Earth|planet Earth
+688 form|shape
+689 how?|in what way
+690 saint
+691 annex|attach
+692 colour|shade
+693 explorer
+694 place|space
+695 problem
+696 absolutely|really|without any doubt
+697 egg
+698 there is|that is
+699 that one
+700 although|though

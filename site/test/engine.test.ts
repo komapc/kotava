@@ -1,0 +1,60 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { Engine } from '../src/engine.ts'
+import { conjugate } from '../src/english.ts'
+const e = new Engine(JSON.parse(readFileSync(new URL('../public/data/dict.json', import.meta.url), 'utf8')))
+const issues = (s: string) => e.issues(e.tokens(s)).map((i) => [i.kind, i.text, i.fixes[0]])
+const tags = (w: string) => e.analyse(w).map((r) => `${r.lemma}:${r.tag}`)
+test('verb forms', () => {
+  assert.ok(tags('dankal').includes('danká:2s.pres'))
+  assert.ok(tags('dankayar').includes('danká:3s.past'))
+  assert.ok(tags('dankatá').includes('danká:1s.fut'))
+})
+test('wrong adjective vowel is reported with the right form', () => {
+  assert.deepEqual(issues('warzafa teliz'), [['agreement', 'warzafa', 'warzaf']])
+  assert.deepEqual(issues('warzaf teliz'), [])
+})
+test('missing accent', () => assert.ok(e.issues(e.tokens('jin iruba'))[0]?.fixes.includes('irubá')))
+test('names in mid-sentence are not mistakes', () => assert.deepEqual(issues('Jin koe Bezannes tigí.'), []))
+test('odd input does not crash', () => { for (const s of ['', '-', '’', '123', 'constructor toString __proto__', '😀 á', 'f', 'a-']) { const t = e.tokens(s); e.issues(t); e.rough(t) } })
+test('issue positions match the text', () => { const s = 'Bato mona tir pinafa, voxen warzafa teliz.'; for (const i of e.issues(e.tokens(s))) assert.equal(s.slice(i.start, i.end), i.text) })
+test('numerals', () => {
+  for (const [w, g] of [['tol-decit-san-anyuste', '2018'], ['decit-lerd-decem-per-san-teve', '1976'], ['decem-balem-san-aluboye', '145'], ['tol-san-decitoy', '20000'], ['per-decemeafe', '700e'], ['bar-san-tandaf', 'de 31 ans']])
+    assert.equal(e.analyse(w)[0]?.glosses[0], g, w)
+  assert.equal(e.analyse('tol-tol').some((r) => r.glosses[0] === '4'), false)
+})
+test('derived words are guesses, listed words are not', () => {
+  assert.ok(e.analyse('kotavaf')[0]?.guess); assert.ok(!e.analyse('warzaf')[0]?.guess)
+})
+test('past participles and gerunds are known', () => {
+  for (const [w, l] of [['bakayan', 'baká'], ['trovgayan', 'trovgá'], ['kosuxedason', 'kosuxedá'], ['skuyun', 'skú']]) assert.ok(e.analyse(w).some((r) => r.lemma === l && r.tag.startsWith('part')), w)
+})
+const en = new Engine(JSON.parse(readFileSync(new URL('../public/data/dict.json', import.meta.url), 'utf8')), JSON.parse(readFileSync(new URL('../public/data/en.json', import.meta.url), 'utf8')))
+test('English verb forms', () => {
+  const c = (g: string, tag: string, o: { subject?: boolean; perfect?: boolean; passive?: boolean; neg?: string; cond?: boolean } = {}) => conjugate(g, tag, !!o.subject, !!o.perfect, !!o.passive, o.neg ?? '', !!o.cond)
+  assert.equal(c('go', '3s.past'), 'went')
+  assert.equal(c('carry', '3s.pres'), 'carries')
+  assert.equal(c('see', '3s.pres', { neg: 'not' }), 'does not see')
+  assert.equal(c('be', '1s.pres', { subject: true, neg: 'not' }), 'I am not')
+  assert.equal(c('cancel', '3s.pres', { perfect: true, passive: true }), 'has been cancelled')
+  assert.equal(c('be able to see', '3s.fut'), 'will be able to see')
+  assert.equal(c('can see', '3p.pres', { neg: 'not' }), 'cannot see')
+  assert.equal(c('usually eat', '3s.past'), 'usually ate')
+  assert.equal(c('write', '1s.pres', { subject: true, cond: true, neg: 'not' }), 'I would not write')
+  assert.equal(c('have to go', '3s.pres', { neg: 'no longer' }), 'no longer has to go')
+})
+test('English and French engines read the same words', () => {
+  const s = 'Bato mona tir pinafa, voxen jin va in albá. Tol-decit-san-anyuste zo redur.'
+  assert.deepEqual(en.tokens(s).filter((t) => t.readings.length).map((t) => en.best(t).lemma), e.tokens(s).filter((t) => t.readings.length).map((t) => e.best(t).lemma))
+  assert.deepEqual(en.issues(en.tokens(s)), e.issues(e.tokens(s)))
+})
+test('a word without an English meaning keeps the French one and says so', () => {
+  const rare = Object.keys(JSON.parse(readFileSync(new URL('../public/data/dict.json', import.meta.url), 'utf8')).lem).find((w) => en.analyse(w)[0]?.french)!
+  assert.deepEqual(en.analyse(rare)[0].glosses, e.analyse(rare)[0].glosses)
+  assert.ok(!e.analyse(rare)[0].french)
+})
+test('labels inside a gloss do not reach the rough English', () => {
+  const s = en.rough(en.tokens('Va rin albá. Toklize aal ?')).map((p) => p.text).join(' ')
+  assert.doesNotMatch(s, /singular|Where\?/)
+})
