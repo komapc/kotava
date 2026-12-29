@@ -146,6 +146,16 @@ export class Engine {
     if (!c?.glosses.length || c.french || c.lemma.split(' + ').length !== 2 || !SAYS.some(([part, re]) => part.test(c.lemma) && re.test(french[0]))) return ''
     return c.pos.split(' ')[0] === pos.split(' ')[0] ? c.glosses[0] : ''
   }
+  /** English for a word that only its inflected forms mention (jugemena → jugemen): translated, or worked out from the verb or the parts. */
+  private unlisted(w: string, french: string[]): Pick<Reading, 'glosses' | 'guess' | 'french'> {
+    const e = Object.hasOwn(this.en!, w) ? this.en![w][0] : 0
+    if (e) return { glosses: e.split('|') }
+    const v = this.verbForm(w).find((r) => r.tag.startsWith('part') && r.glosses.length && !r.french)
+    if (v) return { glosses: v.glosses.map((g) => EN.participle(g, v.tag === 'part-act')) }
+    const c = this.compound(w)[0]
+    if (c?.glosses.length && !c.french && SAYS.some(([part, re]) => part.test(c.lemma) && re.test(french[0]))) return { glosses: [c.glosses[0]], guess: true }
+    return { glosses: french, french: true }
+  }
   private verbs(w: string): Reading[] { return this.lemma(w).filter((r) => r.pos === 'verbe') }
 
   /** Regular verb forms: danká → dankayal = danká + past + 2nd person. */
@@ -177,7 +187,7 @@ export class Engine {
       for (const [lemma, tag, g] of this.d.irr[w]) {
         const base = this.lemma(lemma)
         if (base.length) out.push(...base.slice(0, 2).map((r) => ({ ...r, tag })))
-        else if (g) out.push({ lemma, pos: '', tag, glosses: g.split('|'), ...(this.en && { french: true }) })
+        else if (g) out.push({ lemma, pos: '', tag, ...(this.en ? this.unlisted(lemma, g.split('|')) : { glosses: g.split('|') }) })
       }
     }
     out.push(...this.verbForm(w))
