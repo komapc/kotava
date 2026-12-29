@@ -1,6 +1,6 @@
 # Котава ↔ французский: машинный перевод
 
-Локальный проект, git нет, ничего не опубликовано. Образец: `../apertium-dev/llm` (идо, NLLB-600M).
+Сайт: https://kotava.lipu.dev, приватный репозиторий komapc/kotava. Образец: `../apertium-dev/llm` (идо, NLLB-600M).
 
 ## Цель (Mark, 2026-12-29)
 Прочитать тексты на котаве и понять, не чушь ли это. Нужно только направление с котавы.
@@ -53,3 +53,4 @@
 - Опубликовано 2026-12-29 с согласия Марка: https://kotava.lipu.dev (Cloudflare Worker `kotava-reader`, noindex). Обновить: `cd site && npm test && npm run build && npx wrangler deploy`. Ключ OpenRouter истекает 2027-03-29, общий лимит $5: до этого заменить (`npx wrangler secret put OPENROUTER_API_KEY`).
 - Английский (опубликован 2026-12-29 с согласия Марка): переключатель French / English. `data/en/todo.tsv` — 5092 строки самых частых слов, `data/en/p*.txt` — английские значения (перевёл Claude с французских толкований), `corpus/build_english.py` собирает `site/public/data/en.json`. Формы английских глаголов: `site/src/english.ts`. Непереведённые слова остаются на французском жёлтым курсивом; часть производных собирается из переведённых частей (`fromParts` в `engine.ts`).
 - Проверка английского: `node test/evaluate_en.ts` на 431 паре Tatoeba (пары в `data/raw`, не публиковать): черновой английский chrF 33,5; «Fluent (AI)» получает французский разбор и подсказку `PROMPT_EN`, её качество измерено только на глаз (14 фраз).
+- Аналитика (2026-12-29): GA4 `G-WPSNVDJ1EZ`, подключена через общий `https://geo.lipu.dev/consent.js` (исходник в lipu-hub, `geo/client/consent.js`). Событие `translate` {direction, chars} после ответа ИИ; сам текст не отправляется. Сайт остаётся `noindex`; `robots.txt`, `sitemap.xml` и canonical нужны для `check_sites.py` хаба.
