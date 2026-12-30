@@ -88,3 +88,8 @@ test('me- negates any word', () => {
   assert.match(e.rough(e.tokens('Kabay someblir.')).map((p) => p.text).join(' '), /ne vit pas/)
 })
 test('verbs of state made from adjectives', () => { assert.equal(en.analyse('tuyatkawer')[0].glosses[0], 'become furious'); assert.equal(en.analyse('tuyatkawer')[0].tag, '3s.pres') })
+test('vuest- is short for vuestexa', () => {
+  const s = '(en) vuest- : CITES', t = e.tokens(s)
+  assert.equal(t.find((x) => x.text === 'vuest-')?.readings[0].lemma, 'vuestexa'); assert.equal(en.analyse('vuest-')[0].glosses[0], 'reference')
+  assert.ok(!e.issues(t).some((i) => i.text.startsWith('vuest')))
+})

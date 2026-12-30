@@ -138,6 +138,8 @@ function withoutInfix(w: string, x: string): string[] {
   }
   return out
 }
+/** Abbreviations end in a hyphen: vuest- stands for vuestexa "reference" in the source lists of Wikipedia articles. */
+const ABBR: Record<string, string> = { 'vuest-': 'vuestexa' }
 const SUBJECT: Record<string, string> = { '1s': 'je', '2s': 'tu', '1p': 'nous', '2p': 'vous', '4p': 'nous' }
 const PRONOUNS = new Set(['jin', 'rin', 'in', 'min', 'win', 'sin', 'cin'])
 const VOWEL = /[aeiou]$/
@@ -325,6 +327,7 @@ export class Engine {
     let r = this.known(word)
     const low = word.toLowerCase()
     if (!r.length && low !== word) r = this.known(low)
+    if (!r.length && Object.hasOwn(ABBR, low)) r = this.lemma(ABBR[low])
     if (!r.length) r = this.compound(low)
     if (this.cache.size > 20000) this.cache.clear()
     this.cache.set(word, r)

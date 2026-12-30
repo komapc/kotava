@@ -1,6 +1,6 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
-import { AlertTriangle, ArrowRight, CheckCircle, Copy, Loader2, Shuffle } from 'lucide-react'
-import { randomArticle } from './wikipedia'
+import { type FormEvent, useEffect, useMemo, useRef, useState } from 'react'
+import { AlertTriangle, ArrowRight, CheckCircle, Copy, Loader2, Search, Shuffle } from 'lucide-react'
+import { articleByTitle, randomArticle, suggestTitles } from './wikipedia'
 import { Engine, TAG_TEXT, type Data, type Issue, type Reading, type Token } from './engine'
 
 type Mode = 'words' | 'rough' | 'fluent'
@@ -71,6 +71,9 @@ const App = () => {
   const [picked, setPicked] = useState<number | null>(null)
   const [minSize, setMinSize] = useState(200)
   const [loadingArticle, setLoadingArticle] = useState(false)
+  const [title, setTitle] = useState('')
+  const [titles, setTitles] = useState<string[]>([])
+  const [notice, setNotice] = useState('')
   const [copied, setCopied] = useState(false)
   const [ai, setAi] = useState<{ source: string; lang: Lang; text: string; error: string } | null>(null)
   const [asking, setAsking] = useState(false)
@@ -106,7 +109,7 @@ const App = () => {
   const mistakes = issues.filter((i) => i.kind !== 'unknown')
   const unknown = issues.filter((i) => i.kind === 'unknown')
 
-  const change = (t: string) => { setText(t.slice(0, MAX)); setPicked(null) }
+  const change = (t: string) => { setText(t.slice(0, MAX)); setPicked(null); setNotice('') }
   const fix = (i: Issue, to: string) => change(text.slice(0, i.start) + to + text.slice(i.end))
 
   const translate = async () => {
@@ -126,15 +129,27 @@ const App = () => {
   }
   const answer = ai?.source === text && ai.lang === lang ? ai : null           // an edited text needs a new translation
 
-  const loadArticle = async () => {
+  useEffect(() => {                                                                // titles for the list under the field
+    const t = title.trim()
+    if (t.length < 3 || /wikipedia\.org/i.test(t)) { setTitles([]); return }
+    let old = false
+    const timer = setTimeout(() => suggestTitles(t).then((x) => { if (!old) setTitles(x) }).catch(() => {}), 500)
+    return () => { old = true; clearTimeout(timer) }
+  }, [title])
+
+  const loadArticle = async (get: () => Promise<{ text: string; cut?: boolean }>) => {
     setLoadingArticle(true)
     try {
-      change(await randomArticle(minSize, MAX_AI))       // short enough for the AI
+      const a = await get()
+      change(a.text)
+      if (a.cut) setNotice(`The article is longer than ${MAX} characters; only its beginning is shown.`)
       setError('')
     } catch (e) {
       setError(`Could not load a Wikipedia article (${e instanceof Error ? e.message : 'network error'}).`)
     } finally { setLoadingArticle(false) }
   }
+  const loadRandom = () => loadArticle(async () => ({ text: await randomArticle(minSize, MAX_AI) }))   // short enough for the AI
+  const loadTitle = (e: FormEvent) => { e.preventDefault(); if (title.trim()) loadArticle(() => articleByTitle(title, MAX)) }
 
   const joined = rough.map((p, i) => {
     const prev = rough[i - 1]
@@ -182,7 +197,7 @@ const App = () => {
               <div className="flex justify-between items-center mb-2 min-h-8">
                 <h2 className={label}>Kotava</h2>
                 <div className="flex flex-wrap justify-end items-center gap-x-1">
-                  <button onClick={loadArticle} disabled={loadingArticle} className={small} title="Load a random Kotava Wikipedia article">
+                  <button onClick={loadRandom} disabled={loadingArticle} className={small} title="Load a random Kotava Wikipedia article">
                     {loadingArticle ? <Loader2 className="w-4 h-4 animate-spin" /> : <Shuffle className="w-4 h-4" />} Random article
                   </button>
                   <select value={minSize} onChange={(e) => setMinSize(Number(e.target.value))} aria-label="Minimum article length" title="Minimum article length"
@@ -191,6 +206,12 @@ const App = () => {
                   </select>
                 </div>
               </div>
+              <form onSubmit={loadTitle} className="flex items-center gap-1 mb-2">
+                <input value={title} onChange={(e) => setTitle(e.target.value)} list="titles" aria-label="Title or link of a Kotava Wikipedia article" placeholder="Wikipedia article: title or link"
+                  className="flex-1 min-w-0 bg-white/5 border border-white/20 rounded-md px-3 py-1 text-sm text-white placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-purple-400" />
+                <datalist id="titles">{titles.map((t) => <option key={t} value={t} />)}</datalist>
+                <button type="submit" disabled={loadingArticle || !title.trim()} className={small}><Search className="w-4 h-4" /> Load</button>
+              </form>
               <div className="relative h-52 sm:h-72 bg-white/5 border border-white/20 rounded-lg overflow-hidden focus-within:ring-2 focus-within:ring-purple-400">
                 <div ref={back} aria-hidden="true" className={`${box} absolute inset-0 overflow-y-scroll text-transparent pointer-events-none`}>
                   <Highlights text={text} issues={issues} />
@@ -202,6 +223,7 @@ const App = () => {
                   className={`${box} absolute inset-0 w-full h-full overflow-y-scroll bg-transparent text-white placeholder-white/50 resize-none focus:outline-none`}
                 />
               </div>
+              {notice && <p role="status" className="mt-2 text-sm text-white/70">{notice}</p>}
               <div className="mt-2 flex flex-wrap items-center gap-1">
                 <span className="text-white/60 text-sm mr-1">Examples:</span>
                 {EXAMPLES.map(([n, t]) => <button key={n} className={small} onClick={() => change(t)}>{n}</button>)}
@@ -294,7 +316,7 @@ const App = () => {
 
           <section className="mt-8 max-w-3xl mx-auto text-white/75 text-sm space-y-2">
             <p><a className="underline" href="https://en.wikipedia.org/wiki/Kotava">Kotava</a> is a constructed language whose vocabulary is not based on any existing language.</p>
-            <p>Your text is analysed on your device and is sent only when you press “Translate with AI”. “Random article” loads a text from the Kotava Wikipedia. Google Analytics counts visits and AI translations; it never gets your text.</p>
+            <p>Your text is analysed on your device and is sent only when you press “Translate with AI”. Articles are loaded from the Kotava Wikipedia, which receives the title you type in the article field. Google Analytics counts visits and AI translations; it never gets your text.</p>
           </section>
         </main>
       </div>
