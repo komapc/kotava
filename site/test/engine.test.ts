@@ -102,3 +102,11 @@ test('adjectives made from nouns and verbs', () => {
   assert.ok(!g('vageiskaf').guess); assert.equal(g('vageiskaf').glosses[0], 'dévêtu')          // listed words keep their own meaning
   assert.equal(g('komars').lemma, 'kom + -rs-')
 })
+test('combined conjunctions', () => {
+  for (const [w, lemma, fr, english] of [['voxis', 'vox + is', 'mais aussi', 'but also'], ['numaze', 'num + aze', 'et donc ensuite', 'and so afterwards'], ['voxisen', 'vox + isen', 'mais aussi', 'but also'], ['isnumen', 'is + numen', 'et donc', 'and so']]) {
+    assert.equal(e.analyse(w)[0].lemma, lemma); assert.equal(e.analyse(w)[0].glosses[0], fr); assert.equal(en.analyse(w)[0].glosses[0], english)
+  }
+  assert.deepEqual(issues('Va iewafa gerlanta estuyú numaze ve akoleyé.'), [])
+  assert.match(en.rough(en.tokens('Va eyelt voxis zolpa buré.')).map((p) => p.text).join(' '), /but also/)
+  assert.ok(!e.analyse('voxen')[0].guess); assert.equal(e.analyse('isis').length, 0); assert.equal(e.analyse('nekisik')[0].lemma, 'nekí + -sik'); assert.ok(e.tokens('Jin koe Azis tigí.')[2].name)
+})
