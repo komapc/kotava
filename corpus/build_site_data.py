@@ -53,6 +53,8 @@ for l in open(R / "data/raw/fra_forms.jsonl"):
         for w, k in (("présent", "pres"), ("imparfait", "past"), ("futur", "fut")):
             if w in d: i = KEYS.index(PN[a] + b[0] + "." + k); t[i] = t[i] or x["form"]
 fr["avoir"][:6] = ["ai", "as", "a", "avons", "avez", "ont"]   # the page "a" does not parse
+for h, x in {"prendre": "pris", "apprendre": "appris", "compromettre": "compromis", "démettre": "démis", "dériver": "dérivé"}.items():
+    if h in fr: fr[h][18] = x                                 # missing or wrong in the French data
 fr = {h: t for h, t in fr.items() if any(t)}
 out = json.dumps({"pos": pos, "lem": lem, "irr": irr, "fr": fr}, ensure_ascii=False, separators=(",", ":"))
 p = R / "site/public/data/dict.json"; p.write_text(out)

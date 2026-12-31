@@ -93,3 +93,12 @@ test('vuest- is short for vuestexa', () => {
   assert.equal(t.find((x) => x.text === 'vuest-')?.readings[0].lemma, 'vuestexa'); assert.equal(en.analyse('vuest-')[0].glosses[0], 'reference')
   assert.ok(!e.issues(t).some((i) => i.text.startsWith('vuest')))
 })
+test('adjectives made from nouns and verbs', () => {
+  const g = (w: string, x = e) => x.analyse(w)[0]
+  assert.equal(g('aptiskafa').lemma, 'apta + -iskaf'); assert.equal(g('aptiskafa').tag, 'adj'); assert.equal(g('aptiskafa').glosses[0], 'sans variété')
+  assert.equal(g('lumkirafa').lemma, 'lum + -kiraf'); assert.equal(g('lumkirafa', en).glosses[0], 'with dimension')
+  assert.equal(g('gratcakorafo').glosses[0], 'en forme de jupe'); assert.equal(g('tazukafa').lemma, 'tazuk + -f'); assert.equal(g('latinafa'), undefined)
+  assert.equal(g('felinafa').glosses[0], 'dominé'); assert.equal(g('felinafa').lemma, 'felí + -naf')
+  assert.ok(!g('vageiskaf').guess); assert.equal(g('vageiskaf').glosses[0], 'dévêtu')          // listed words keep their own meaning
+  assert.equal(g('komars').lemma, 'kom + -rs-')
+})
