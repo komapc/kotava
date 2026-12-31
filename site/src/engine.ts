@@ -112,6 +112,17 @@ const VERBAL: [string, string, (g: string) => string][] = [
   ['ra', 'nom', (g) => `action de ${g}`], ['ks', 'nom', (g) => `chose obtenue par l’action de ${g}`], ['siki', 'nom', (g) => `instrument pour ${g}`],
   ['siko', 'nom', (g) => `appareil pour ${g}`], ['sik', 'nom', (g) => `personne qui fait : ${g}`], ['nik', 'nom', (g) => `personne qui subit : ${g}`],
 ]
+// Adjectives made from nouns. Before a vowel the noun loses its final "a": apta → aptiskaf, but vage → vageiskaf, lum → lumkiraf.
+const ADJECTIVE: [string, Say, Say][] = [
+  ['iskaf', (g) => `sans ${g}`, (g) => `without ${g}`],
+  ['kiraf', (g) => `avec ${g}`, (g) => `with ${g}`],
+  ['koraf', (g) => `en forme de ${g}`, (g) => `shaped like ${g}`],
+  ['toraf', (g) => `qui détruit ou mange : ${g}`, (g) => `that destroys or eats: ${g}`],
+  ['famaf', (g) => `qui aime : ${g}`, (g) => `fond of: ${g}`],
+  ['fimaf', (g) => `qui déteste : ${g}`, (g) => `that hates: ${g}`],
+  ['enjaf', (g) => `à qui il manque : ${g}`, (g) => `missing: ${g}`],
+  ['ukaf', (g) => `couleur ${g}`, (g) => `${g}-coloured`],
+]
 const TOTAL: [string, string][] = [['vol', 'contraire de :'], ['abdi', 'par avance :']]
 // "Total" suffixes, added to any noun, adjective or verb: ewala → ewalama, aptolk → aptolkam, luvakaf → luvakamaf, estú → estumú.
 // For each suffix: French for a noun, an adjective or adverb, a verb; then the same in English.
@@ -138,6 +149,8 @@ function withoutInfix(w: string, x: string): string[] {
   }
   return out
 }
+/** Abbreviations end in a hyphen: vuest- stands for vuestexa "reference" in the source lists of Wikipedia articles. */
+const ABBR: Record<string, string> = { 'vuest-': 'vuestexa' }
 const SUBJECT: Record<string, string> = { '1s': 'je', '2s': 'tu', '1p': 'nous', '2p': 'vous', '4p': 'nous' }
 const PRONOUNS = new Set(['jin', 'rin', 'in', 'min', 'win', 'sin', 'cin'])
 const VOWEL = /[aeiou]$/
@@ -264,6 +277,26 @@ export class Engine {
         return [{ ...r, lemma: `me- + ${r.lemma}`, glosses: [r.pos === 'verbe' ? (en ? (g.startsWith('can ') ? `be unable to ${g.slice(4)}` : `not ${g}`) : `ne pas ${g}`) : !r.pos.startsWith('nom') ? `${en ? 'not' : 'non'} ${g}` : g.includes(' ') ? `${en ? 'lack of:' : 'absence de :'} ${g}` : `non-${g}`], note: undefined, guess: true }]
       }
     }
+    const adj = w.match(/^(.+f)([aeiou]?)$/)
+    // but tazukaf is tazuk "shape" + -f, not taza "tool" + -ukaf
+    if (adj && ![adj[1].slice(0, -1), adj[1].slice(0, -2)].some((x) => this.lemma(x).some((r) => /^nom/.test(r.pos)))) {
+      const tag = adj[2] ? 'adj' : ''
+      for (const [end, french, english] of ADJECTIVE) {
+        const stem = adj[1].slice(0, -end.length)
+        if (!adj[1].endsWith(end) || stem.length < 2) continue
+        const nouns = [stem, ...(/^[aeiou]/.test(end) ? [stem + 'a'] : [])].flatMap((x) => [...base(x), ...this.lemma(x[0].toUpperCase() + x.slice(1))])
+        const r = nouns.find((x) => /^nom/.test(x.pos) && !x.tag && x.glosses.length && !/^(lettre|letter) /.test(x.glosses[0]))
+        if (r) return [{ ...r, lemma: `${r.lemma} + -${end}`, pos: 'adjectif', tag, glosses: [this.en && !r.french ? english(r.glosses[0]) : elide(french(r.glosses[0]))], note: undefined, guess: true }]
+      }
+      // from verbs: -naf, a lasting result (arbenaf "broken"); -saf, a permanent quality (avlasaf "who always walks")
+      const v = adj[1].match(/^(.{2,})([aeiou])([ns])af$/)
+      const r = v && this.verbs(v[1] + ACC[v[2]]).find((x) => x.glosses.length && !/(^|[ ’])(être|be)$/.test(x.glosses[0]))
+      if (r) {
+        const active = v[3] === 's', en = this.en && !r.french, g = r.glosses[0]
+        const say = en ? (active ? `always ${EN.ing(g)}` : EN.participle(g, false)) : this.participle(g, active) + (active ? ' en permanence' : '')
+        return [{ ...r, lemma: `${r.lemma} + -${v[3]}af`, pos: 'adjectif', tag, glosses: [say], note: undefined, guess: true }]
+      }
+    }
     for (const [x, french, english] of INFIX) for (const put of withoutInfix(w, x)) {
       const r = this.known(put).find((y) => y.glosses.length && /^(nom|adjectif|adverbe|verbe)/.test(y.pos) && !/propre|numéral/.test(y.pos))
       if (!r) continue
@@ -325,6 +358,7 @@ export class Engine {
     let r = this.known(word)
     const low = word.toLowerCase()
     if (!r.length && low !== word) r = this.known(low)
+    if (!r.length && Object.hasOwn(ABBR, low)) r = this.lemma(ABBR[low])
     if (!r.length) r = this.compound(low)
     if (this.cache.size > 20000) this.cache.clear()
     this.cache.set(word, r)
