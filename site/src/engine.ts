@@ -149,6 +149,13 @@ function withoutInfix(w: string, x: string): string[] {
   }
   return out
 }
+// Linking conjunctions combine in pairs; only the last one takes the ending -e, -en or -u: vox + is → voxis "but also", num + aze → numaze "and so afterwards".
+// French at the beginning and further on, then English.
+const LINK: Record<string, [string, string, string, string]> = {
+  is: ['et', 'aussi', 'and', 'also'], az: ['et puis', 'ensuite', 'and then', 'afterwards'], num: ['et donc', 'donc', 'and so', 'so'], vox: ['mais', 'mais', 'but', 'but'], vols: ['mais pas', 'mais pas', 'but not', 'but not'],
+  nek: ['pourtant', 'pourtant', 'yet', 'yet'], ok: ['ou', 'ou', 'or', 'or'], ik: ['et/ou', 'et/ou', 'and/or', 'and/or'], mei: ['ni', 'ni', 'nor', 'nor'], kir: ['car', 'car', 'because', 'because'],
+}
+const LINKS = new RegExp(`^((?:${Object.keys(LINK).join('|')}){2})(?:en?|u)?$`)
 /** Abbreviations end in a hyphen: vuest- stands for vuestexa "reference" in the source lists of Wikipedia articles. */
 const ABBR: Record<string, string> = { 'vuest-': 'vuestexa' }
 const SUBJECT: Record<string, string> = { '1s': 'je', '2s': 'tu', '1p': 'nous', '2p': 'vous', '4p': 'nous' }
@@ -255,6 +262,9 @@ export class Engine {
       const n = end.test(w) ? numeral(w.replace(end, '')) : NaN
       if (n) return [{ lemma: w.replace(/([oa][yf]|eaf)[aeiou]$/, '$1'), pos, tag: '', glosses: [(this.en ? NUM_EN[i] : say)(n)] }]
     }
+    const links = w.match(LINKS)?.[1].match(new RegExp(Object.keys(LINK).join('|'), 'g'))
+    if (links && new Set(links).size === links.length) return [{ lemma: [...links.slice(0, -1), links.at(-1)! + w.slice(links.join('').length)].join(' + '), pos: 'conjonction', tag: '',
+      glosses: [links.map((x, i) => LINK[x][(this.en ? 2 : 0) + (i ? 1 : 0)]).join(' ')], guess: true }]
     const base = (x: string) => { const k = this.known(x); return k.length || depth > 1 ? k : this.compound(x, depth + 1) }
     // basic prefixes come first: gonomal is gon + omal, not gono + mal; only then verbs that are compounds themselves (somerewar = so + me + rewar)
     for (const find of depth > 1 ? [(x: string) => this.known(x)] : [(x: string) => this.known(x), base]) for (const [p, beforeVowel, french, english] of PREFIX) {
@@ -372,8 +382,8 @@ export class Engine {
       let t = m[0]
       if (word && t.endsWith('-') && !this.analyse(t).length) t = t.slice(0, -1)
       let readings = word ? this.analyse(t) : []
-      // A capital in mid-sentence is a name (Valaam), not a word with a total suffix.
-      if (out.at(-1)?.word && t[0] !== t[0].toLowerCase() && / \+ -(ck|ns|rs|ny|j|m|p)-/.test(readings[0]?.lemma ?? '')) readings = []
+      // A capital in mid-sentence is a name (Valaam, Azis), not a word with a total suffix or two conjunctions.
+      if (out.at(-1)?.word && t[0] !== t[0].toLowerCase() && (/ \+ -(ck|ns|rs|ny|j|m|p)-/.test(readings[0]?.lemma ?? '') || (readings[0]?.guess && LINKS.test(t.toLowerCase())))) readings = []
       out.push({ text: t, start: m.index, end: m.index + t.length, word, readings })
     }
     out.forEach((t) => { t.name = t.word && !t.readings.length && t.text[0] !== t.text[0].toLowerCase() })
